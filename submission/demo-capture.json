@@ -1,0 +1,1839 @@
+{
+  "scenes": [
+    {
+      "title": "Evidence before approval.",
+      "subtitle": "ProcureGuard \u00b7 construction procurement specialists",
+      "lines": [
+        "Reproducible API demonstration",
+        "Actual outputs captured from FastAPI TestClient",
+        "All suppliers, transactions and bids are synthetic.",
+        "No production Amber connection is claimed."
+      ],
+      "caption": "Four MCP tools share structured input, source citations and human review handoffs."
+    },
+    {
+      "title": "Start with traceable input.",
+      "subtitle": "POST /api/agents/investigate",
+      "lines": [
+        "schema_version: 1.0",
+        "provenance: synthetic",
+        "currency: INR",
+        "records: 217",
+        "source: synthetic/purchase_orders.json, row 61",
+        "approval_threshold: 50000; window_days: 7"
+      ],
+      "caption": "Input validation rejects inconsistent amounts, duplicate IDs and orphan record references."
+    },
+    {
+      "title": "Connect the purchase pattern.",
+      "subtitle": "Actual investigation result",
+      "lines": [
+        "type: Split purchase",
+        "exposure: INR 146500.0",
+        "risk_score: 88",
+        "confidence: 0.8",
+        "evidence_ids: PO-061, PO-062, PO-063",
+        "human_review_required: true"
+      ],
+      "caption": "Three orders total INR 146,500 below the per-order threshold. This is an indicator, not proof."
+    },
+    {
+      "title": "Reconcile what arrived.",
+      "subtitle": "Actual delivery specialist result",
+      "lines": [
+        "type: Delivery mismatch",
+        "exposure: INR 19600.0",
+        "confidence: 0.9",
+        "sources: GRN-061, INV-061, PO-061",
+        "decision: review receipt completeness before payment"
+      ],
+      "caption": "Unique invoice quantities total 50; final recorded receipts total 30 each."
+    },
+    {
+      "title": "Change inputs. Change findings.",
+      "subtitle": "Same engine; edited order dates",
+      "lines": [
+        "PO-062 date changed to 2027-01-20",
+        "PO-063 date changed to 2027-02-20",
+        "Split-purchase findings before: 1",
+        "Split-purchase findings after: 0",
+        "No detection code changed."
+      ],
+      "caption": "Orders outside the configured seven-day window no longer trigger this purchase-splitting rule."
+    },
+    {
+      "title": "The cheapest bid is not always comparable.",
+      "subtitle": "POST /api/agents/bid-leveling",
+      "lines": [
+        "Q-1: INR 850,000 | comparable: false",
+        "Q-2: INR 970,000 | comparable: true",
+        "Q-3: INR 1,030,000 | comparable: true",
+        "lowest_comparable_quote: Q-2",
+        "award_authorized: false"
+      ],
+      "caption": "Q-1 omits commissioning. Scope comparison identifies Q-2 as the lowest complete quote."
+    },
+    {
+      "title": "Know when to stop.",
+      "subtitle": "Only the incomplete quote remains",
+      "lines": [
+        "decision: abstain_incomplete_scope",
+        "lowest_comparable_quote: null",
+        "confidence: 0",
+        "human_review_required: true",
+        "Missing scope is never assigned an invented price."
+      ],
+      "caption": "The agent abstains when there is no complete comparable quote."
+    },
+    {
+      "title": "Tested interfaces. Honest limits.",
+      "subtitle": "MCP stdio + HTTP + browser workbench",
+      "lines": [
+        "68 synthetic/API assertions passed",
+        "MCP initialization and structured tool calls passed",
+        "Paid external API cost per run: USD 0",
+        "Local CPU / hosting cost: excluded",
+        "No production accuracy or fraud-savings claim."
+      ],
+      "caption": "Use the included tests, schemas and README to reproduce the results. Human review stays in control."
+    }
+  ],
+  "actual_results": {
+    "initial": {
+      "schema_version": "1.0",
+      "dataset_hash": "70f26b6abf80a77437c3841f41189ae2e748875a1f2d41563839f8c5a765ad82",
+      "provenance": "synthetic",
+      "currency": "INR",
+      "cases": [
+        {
+          "id": "PG-19C5D58D5B",
+          "type": "Duplicate invoice",
+          "title": "Invoice reference submitted more than once",
+          "vendors": [
+            "V001"
+          ],
+          "evidence_ids": [
+            "INV-061",
+            "INV-064"
+          ],
+          "sources": [
+            {
+              "record_id": "INV-061",
+              "document": "synthetic/invoices.json",
+              "row": 61
+            },
+            {
+              "record_id": "INV-064",
+              "document": "synthetic/invoices.json",
+              "row": 64
+            }
+          ],
+          "risk_score": 95,
+          "severity": "High",
+          "confidence": 0.98,
+          "confidence_basis": "Heuristic confidence in the observed indicator, not a fraud probability; not calibrated on real-world labels.",
+          "exposure": 49000.0,
+          "explanation": "Same vendor, normalized invoice reference and amount occur repeatedly.",
+          "next_step": "Check payment status and whether duplicates came from ingestion.",
+          "alternative": "Duplicate records do not prove duplicate payment.",
+          "status": "Open",
+          "human_review_required": true
+        },
+        {
+          "id": "PG-FE70E898A5",
+          "type": "Split purchase",
+          "title": "Purchases cluster below approval threshold",
+          "vendors": [
+            "V001"
+          ],
+          "evidence_ids": [
+            "PO-061",
+            "PO-062",
+            "PO-063"
+          ],
+          "sources": [
+            {
+              "record_id": "PO-061",
+              "document": "synthetic/purchase_orders.json",
+              "row": 61
+            },
+            {
+              "record_id": "PO-062",
+              "document": "synthetic/purchase_orders.json",
+              "row": 62
+            },
+            {
+              "record_id": "PO-063",
+              "document": "synthetic/purchase_orders.json",
+              "row": 63
+            }
+          ],
+          "risk_score": 88,
+          "severity": "High",
+          "confidence": 0.8,
+          "confidence_basis": "Heuristic confidence in the observed indicator, not a fraud probability; not calibrated on real-world labels.",
+          "exposure": 146500.0,
+          "explanation": "3 POs total INR 146,500.00 in 7 days; each falls below the configured 50,000.00 threshold.",
+          "next_step": "Review original requisitions and the applicable approval policy.",
+          "alternative": "Separate urgent requirements can produce legitimate separate orders.",
+          "status": "Open",
+          "human_review_required": true
+        },
+        {
+          "id": "PG-69AFD1216B",
+          "type": "Delivery mismatch",
+          "title": "Billed quantity exceeds final receipts",
+          "vendors": [
+            "V001"
+          ],
+          "evidence_ids": [
+            "GRN-061",
+            "INV-061",
+            "PO-061"
+          ],
+          "sources": [
+            {
+              "record_id": "PO-061",
+              "document": "synthetic/purchase_orders.json",
+              "row": 61
+            },
+            {
+              "record_id": "INV-061",
+              "document": "synthetic/invoices.json",
+              "row": 61
+            },
+            {
+              "record_id": "GRN-061",
+              "document": "synthetic/deliveries.json",
+              "row": 61
+            }
+          ],
+          "risk_score": 85,
+          "severity": "High",
+          "confidence": 0.9,
+          "confidence_basis": "Heuristic confidence in the observed indicator, not a fraud probability; not calibrated on real-world labels.",
+          "exposure": 19600.0,
+          "explanation": "Unique invoice quantities total 50; final recorded receipts total 30 each.",
+          "next_step": "Confirm all receipts and whether remaining goods are in transit.",
+          "alternative": "Missing or delayed receipt entry can explain the mismatch.",
+          "status": "Open",
+          "human_review_required": true
+        },
+        {
+          "id": "PG-883EACC6B3",
+          "type": "Vendor connection",
+          "title": "Suppliers share a payment destination",
+          "vendors": [
+            "V001",
+            "V002"
+          ],
+          "evidence_ids": [
+            "V001",
+            "V002"
+          ],
+          "sources": [
+            {
+              "record_id": "V001",
+              "document": "synthetic/vendors.json",
+              "row": 1
+            },
+            {
+              "record_id": "V002",
+              "document": "synthetic/vendors.json",
+              "row": 2
+            }
+          ],
+          "risk_score": 80,
+          "severity": "High",
+          "confidence": 0.98,
+          "confidence_basis": "Heuristic confidence in the observed indicator, not a fraud probability; not calibrated on real-world labels.",
+          "exposure": 0,
+          "explanation": "Two or more supplied vendor records share the same nonempty normalized bank token.",
+          "next_step": "Confirm ownership and bank details independently.",
+          "alternative": "Group companies or a payment service may legitimately share an account.",
+          "status": "Open",
+          "human_review_required": true
+        },
+        {
+          "id": "PG-18F4192106",
+          "type": "Bid rotation",
+          "title": "A bidder cohort repeats its winning sequence",
+          "vendors": [
+            "V001",
+            "V002",
+            "V003"
+          ],
+          "evidence_ids": [
+            "BID-001",
+            "BID-002",
+            "BID-003",
+            "BID-004",
+            "BID-005",
+            "BID-006",
+            "BID-007",
+            "BID-008",
+            "BID-009",
+            "BID-010",
+            "BID-011",
+            "BID-012",
+            "BID-013",
+            "BID-014",
+            "BID-015",
+            "BID-016",
+            "BID-017",
+            "BID-018"
+          ],
+          "sources": [
+            {
+              "record_id": "BID-001",
+              "document": "synthetic/bids.json",
+              "row": 1
+            },
+            {
+              "record_id": "BID-002",
+              "document": "synthetic/bids.json",
+              "row": 2
+            },
+            {
+              "record_id": "BID-003",
+              "document": "synthetic/bids.json",
+              "row": 3
+            },
+            {
+              "record_id": "BID-004",
+              "document": "synthetic/bids.json",
+              "row": 4
+            },
+            {
+              "record_id": "BID-005",
+              "document": "synthetic/bids.json",
+              "row": 5
+            },
+            {
+              "record_id": "BID-006",
+              "document": "synthetic/bids.json",
+              "row": 6
+            },
+            {
+              "record_id": "BID-007",
+              "document": "synthetic/bids.json",
+              "row": 7
+            },
+            {
+              "record_id": "BID-008",
+              "document": "synthetic/bids.json",
+              "row": 8
+            },
+            {
+              "record_id": "BID-009",
+              "document": "synthetic/bids.json",
+              "row": 9
+            },
+            {
+              "record_id": "BID-010",
+              "document": "synthetic/bids.json",
+              "row": 10
+            },
+            {
+              "record_id": "BID-011",
+              "document": "synthetic/bids.json",
+              "row": 11
+            },
+            {
+              "record_id": "BID-012",
+              "document": "synthetic/bids.json",
+              "row": 12
+            },
+            {
+              "record_id": "BID-013",
+              "document": "synthetic/bids.json",
+              "row": 13
+            },
+            {
+              "record_id": "BID-014",
+              "document": "synthetic/bids.json",
+              "row": 14
+            },
+            {
+              "record_id": "BID-015",
+              "document": "synthetic/bids.json",
+              "row": 15
+            },
+            {
+              "record_id": "BID-016",
+              "document": "synthetic/bids.json",
+              "row": 16
+            },
+            {
+              "record_id": "BID-017",
+              "document": "synthetic/bids.json",
+              "row": 17
+            },
+            {
+              "record_id": "BID-018",
+              "document": "synthetic/bids.json",
+              "row": 18
+            }
+          ],
+          "risk_score": 76,
+          "severity": "High",
+          "confidence": 0.65,
+          "confidence_basis": "Heuristic confidence in the observed indicator, not a fraud probability; not calibrated on real-world labels.",
+          "exposure": 0,
+          "explanation": "3 co-bidders repeat the same winning order over 6 tenders.",
+          "next_step": "Inspect bids, capacity constraints and ownership relationships.",
+          "alternative": "Specialization or resource constraints can create rotation.",
+          "status": "Open",
+          "human_review_required": true
+        },
+        {
+          "id": "PG-A5F80553EB",
+          "type": "Price anomaly",
+          "title": "Unit price exceeds historical category median",
+          "vendors": [
+            "V004"
+          ],
+          "evidence_ids": [
+            "PO-001",
+            "PO-002",
+            "PO-003",
+            "PO-004",
+            "PO-005",
+            "PO-006",
+            "PO-007",
+            "PO-008",
+            "PO-009",
+            "PO-010",
+            "PO-011",
+            "PO-012",
+            "PO-013",
+            "PO-014",
+            "PO-015",
+            "PO-016",
+            "PO-017",
+            "PO-018",
+            "PO-019",
+            "PO-020",
+            "PO-021",
+            "PO-022",
+            "PO-023",
+            "PO-024",
+            "PO-025",
+            "PO-026",
+            "PO-027",
+            "PO-028",
+            "PO-029",
+            "PO-030",
+            "PO-031",
+            "PO-032",
+            "PO-033",
+            "PO-034",
+            "PO-035",
+            "PO-036",
+            "PO-037",
+            "PO-038",
+            "PO-039",
+            "PO-040",
+            "PO-041",
+            "PO-042",
+            "PO-043",
+            "PO-044",
+            "PO-045",
+            "PO-046",
+            "PO-047",
+            "PO-048",
+            "PO-049",
+            "PO-050",
+            "PO-051",
+            "PO-052",
+            "PO-053",
+            "PO-054",
+            "PO-055",
+            "PO-056",
+            "PO-057",
+            "PO-058",
+            "PO-059",
+            "PO-060",
+            "PO-061",
+            "PO-062",
+            "PO-064"
+          ],
+          "sources": [
+            {
+              "record_id": "PO-064",
+              "document": "synthetic/purchase_orders.json",
+              "row": 64
+            },
+            {
+              "record_id": "PO-001",
+              "document": "synthetic/purchase_orders.json",
+              "row": 1
+            },
+            {
+              "record_id": "PO-002",
+              "document": "synthetic/purchase_orders.json",
+              "row": 2
+            },
+            {
+              "record_id": "PO-003",
+              "document": "synthetic/purchase_orders.json",
+              "row": 3
+            },
+            {
+              "record_id": "PO-004",
+              "document": "synthetic/purchase_orders.json",
+              "row": 4
+            },
+            {
+              "record_id": "PO-005",
+              "document": "synthetic/purchase_orders.json",
+              "row": 5
+            },
+            {
+              "record_id": "PO-006",
+              "document": "synthetic/purchase_orders.json",
+              "row": 6
+            },
+            {
+              "record_id": "PO-007",
+              "document": "synthetic/purchase_orders.json",
+              "row": 7
+            },
+            {
+              "record_id": "PO-008",
+              "document": "synthetic/purchase_orders.json",
+              "row": 8
+            },
+            {
+              "record_id": "PO-009",
+              "document": "synthetic/purchase_orders.json",
+              "row": 9
+            },
+            {
+              "record_id": "PO-010",
+              "document": "synthetic/purchase_orders.json",
+              "row": 10
+            },
+            {
+              "record_id": "PO-011",
+              "document": "synthetic/purchase_orders.json",
+              "row": 11
+            },
+            {
+              "record_id": "PO-012",
+              "document": "synthetic/purchase_orders.json",
+              "row": 12
+            },
+            {
+              "record_id": "PO-013",
+              "document": "synthetic/purchase_orders.json",
+              "row": 13
+            },
+            {
+              "record_id": "PO-014",
+              "document": "synthetic/purchase_orders.json",
+              "row": 14
+            },
+            {
+              "record_id": "PO-015",
+              "document": "synthetic/purchase_orders.json",
+              "row": 15
+            },
+            {
+              "record_id": "PO-016",
+              "document": "synthetic/purchase_orders.json",
+              "row": 16
+            },
+            {
+              "record_id": "PO-017",
+              "document": "synthetic/purchase_orders.json",
+              "row": 17
+            },
+            {
+              "record_id": "PO-018",
+              "document": "synthetic/purchase_orders.json",
+              "row": 18
+            },
+            {
+              "record_id": "PO-019",
+              "document": "synthetic/purchase_orders.json",
+              "row": 19
+            },
+            {
+              "record_id": "PO-020",
+              "document": "synthetic/purchase_orders.json",
+              "row": 20
+            },
+            {
+              "record_id": "PO-021",
+              "document": "synthetic/purchase_orders.json",
+              "row": 21
+            },
+            {
+              "record_id": "PO-022",
+              "document": "synthetic/purchase_orders.json",
+              "row": 22
+            },
+            {
+              "record_id": "PO-023",
+              "document": "synthetic/purchase_orders.json",
+              "row": 23
+            },
+            {
+              "record_id": "PO-024",
+              "document": "synthetic/purchase_orders.json",
+              "row": 24
+            },
+            {
+              "record_id": "PO-025",
+              "document": "synthetic/purchase_orders.json",
+              "row": 25
+            },
+            {
+              "record_id": "PO-026",
+              "document": "synthetic/purchase_orders.json",
+              "row": 26
+            },
+            {
+              "record_id": "PO-027",
+              "document": "synthetic/purchase_orders.json",
+              "row": 27
+            },
+            {
+              "record_id": "PO-028",
+              "document": "synthetic/purchase_orders.json",
+              "row": 28
+            },
+            {
+              "record_id": "PO-029",
+              "document": "synthetic/purchase_orders.json",
+              "row": 29
+            },
+            {
+              "record_id": "PO-030",
+              "document": "synthetic/purchase_orders.json",
+              "row": 30
+            },
+            {
+              "record_id": "PO-031",
+              "document": "synthetic/purchase_orders.json",
+              "row": 31
+            },
+            {
+              "record_id": "PO-032",
+              "document": "synthetic/purchase_orders.json",
+              "row": 32
+            },
+            {
+              "record_id": "PO-033",
+              "document": "synthetic/purchase_orders.json",
+              "row": 33
+            },
+            {
+              "record_id": "PO-034",
+              "document": "synthetic/purchase_orders.json",
+              "row": 34
+            },
+            {
+              "record_id": "PO-035",
+              "document": "synthetic/purchase_orders.json",
+              "row": 35
+            },
+            {
+              "record_id": "PO-036",
+              "document": "synthetic/purchase_orders.json",
+              "row": 36
+            },
+            {
+              "record_id": "PO-037",
+              "document": "synthetic/purchase_orders.json",
+              "row": 37
+            },
+            {
+              "record_id": "PO-038",
+              "document": "synthetic/purchase_orders.json",
+              "row": 38
+            },
+            {
+              "record_id": "PO-039",
+              "document": "synthetic/purchase_orders.json",
+              "row": 39
+            },
+            {
+              "record_id": "PO-040",
+              "document": "synthetic/purchase_orders.json",
+              "row": 40
+            },
+            {
+              "record_id": "PO-041",
+              "document": "synthetic/purchase_orders.json",
+              "row": 41
+            },
+            {
+              "record_id": "PO-042",
+              "document": "synthetic/purchase_orders.json",
+              "row": 42
+            },
+            {
+              "record_id": "PO-043",
+              "document": "synthetic/purchase_orders.json",
+              "row": 43
+            },
+            {
+              "record_id": "PO-044",
+              "document": "synthetic/purchase_orders.json",
+              "row": 44
+            },
+            {
+              "record_id": "PO-045",
+              "document": "synthetic/purchase_orders.json",
+              "row": 45
+            },
+            {
+              "record_id": "PO-046",
+              "document": "synthetic/purchase_orders.json",
+              "row": 46
+            },
+            {
+              "record_id": "PO-047",
+              "document": "synthetic/purchase_orders.json",
+              "row": 47
+            },
+            {
+              "record_id": "PO-048",
+              "document": "synthetic/purchase_orders.json",
+              "row": 48
+            },
+            {
+              "record_id": "PO-049",
+              "document": "synthetic/purchase_orders.json",
+              "row": 49
+            },
+            {
+              "record_id": "PO-050",
+              "document": "synthetic/purchase_orders.json",
+              "row": 50
+            },
+            {
+              "record_id": "PO-051",
+              "document": "synthetic/purchase_orders.json",
+              "row": 51
+            },
+            {
+              "record_id": "PO-052",
+              "document": "synthetic/purchase_orders.json",
+              "row": 52
+            },
+            {
+              "record_id": "PO-053",
+              "document": "synthetic/purchase_orders.json",
+              "row": 53
+            },
+            {
+              "record_id": "PO-054",
+              "document": "synthetic/purchase_orders.json",
+              "row": 54
+            },
+            {
+              "record_id": "PO-055",
+              "document": "synthetic/purchase_orders.json",
+              "row": 55
+            },
+            {
+              "record_id": "PO-056",
+              "document": "synthetic/purchase_orders.json",
+              "row": 56
+            },
+            {
+              "record_id": "PO-057",
+              "document": "synthetic/purchase_orders.json",
+              "row": 57
+            },
+            {
+              "record_id": "PO-058",
+              "document": "synthetic/purchase_orders.json",
+              "row": 58
+            },
+            {
+              "record_id": "PO-059",
+              "document": "synthetic/purchase_orders.json",
+              "row": 59
+            },
+            {
+              "record_id": "PO-060",
+              "document": "synthetic/purchase_orders.json",
+              "row": 60
+            },
+            {
+              "record_id": "PO-061",
+              "document": "synthetic/purchase_orders.json",
+              "row": 61
+            },
+            {
+              "record_id": "PO-062",
+              "document": "synthetic/purchase_orders.json",
+              "row": 62
+            }
+          ],
+          "risk_score": 72,
+          "severity": "Medium",
+          "confidence": 0.65,
+          "confidence_basis": "Heuristic confidence in the observed indicator, not a fraud probability; not calibrated on real-world labels.",
+          "exposure": 22230.0,
+          "explanation": "Unit price 2,100.00 is 2.12\u00d7 the 62 earlier comparable-category records\u2019 median 988.50.",
+          "next_step": "Verify item specification, unit, tax, freight and quantity comparability.",
+          "alternative": "Specifications, urgent freight or quantity discounts may differ.",
+          "status": "Open",
+          "human_review_required": true
+        }
+      ],
+      "edges": [
+        {
+          "source": "V001",
+          "target": "V002",
+          "label": "Exact normalized bank identifier",
+          "evidence_ids": [
+            "V001",
+            "V002"
+          ]
+        }
+      ],
+      "ml": [
+        {
+          "po_id": "PO-064",
+          "anomaly_score": 0.15573,
+          "outlier": true,
+          "sources": [
+            {
+              "record_id": "PO-064",
+              "document": "synthetic/purchase_orders.json",
+              "row": 64
+            }
+          ]
+        },
+        {
+          "po_id": "PO-062",
+          "anomaly_score": 0.04802,
+          "outlier": true,
+          "sources": [
+            {
+              "record_id": "PO-062",
+              "document": "synthetic/purchase_orders.json",
+              "row": 62
+            }
+          ]
+        },
+        {
+          "po_id": "PO-063",
+          "anomaly_score": 0.02474,
+          "outlier": true,
+          "sources": [
+            {
+              "record_id": "PO-063",
+              "document": "synthetic/purchase_orders.json",
+              "row": 63
+            }
+          ]
+        },
+        {
+          "po_id": "PO-061",
+          "anomaly_score": 0.01073,
+          "outlier": true,
+          "sources": [
+            {
+              "record_id": "PO-061",
+              "document": "synthetic/purchase_orders.json",
+              "row": 61
+            }
+          ]
+        },
+        {
+          "po_id": "PO-008",
+          "anomaly_score": -0.06079,
+          "outlier": false,
+          "sources": [
+            {
+              "record_id": "PO-008",
+              "document": "synthetic/purchase_orders.json",
+              "row": 8
+            }
+          ]
+        }
+      ],
+      "warnings": [],
+      "trace": [
+        {
+          "tool": "integrity",
+          "input_records": 154
+        },
+        {
+          "tool": "reconciliation",
+          "input_records": 191
+        }
+      ],
+      "confidence": 0.65,
+      "confidence_basis": "Minimum indicator confidence; 0 means no positive assertion, not confidence that data is clean.",
+      "human_review_required": true,
+      "decision": "review_required",
+      "summary": {
+        "spend": 1378679.0,
+        "records": 217,
+        "vendors": 8,
+        "open_cases": 6
+      },
+      "threshold": 50000.0,
+      "runtime": {
+        "elapsed_ms": 78.32,
+        "model": "scikit-learn IsolationForest (80 trees, random_state=42); deterministic specialists",
+        "external_api_cost_usd": 0,
+        "cost_scope": "No paid API calls. Local CPU, hosting and energy costs excluded."
+      }
+    },
+    "changed": {
+      "schema_version": "1.0",
+      "dataset_hash": "5d0c37163974ba3ae63d79d7baff1f51374bb31e22cbe6a7fab5c42b487607f6",
+      "provenance": "synthetic",
+      "currency": "INR",
+      "cases": [
+        {
+          "id": "PG-19C5D58D5B",
+          "type": "Duplicate invoice",
+          "title": "Invoice reference submitted more than once",
+          "vendors": [
+            "V001"
+          ],
+          "evidence_ids": [
+            "INV-061",
+            "INV-064"
+          ],
+          "sources": [
+            {
+              "record_id": "INV-061",
+              "document": "synthetic/invoices.json",
+              "row": 61
+            },
+            {
+              "record_id": "INV-064",
+              "document": "synthetic/invoices.json",
+              "row": 64
+            }
+          ],
+          "risk_score": 95,
+          "severity": "High",
+          "confidence": 0.98,
+          "confidence_basis": "Heuristic confidence in the observed indicator, not a fraud probability; not calibrated on real-world labels.",
+          "exposure": 49000.0,
+          "explanation": "Same vendor, normalized invoice reference and amount occur repeatedly.",
+          "next_step": "Check payment status and whether duplicates came from ingestion.",
+          "alternative": "Duplicate records do not prove duplicate payment.",
+          "status": "Open",
+          "human_review_required": true
+        },
+        {
+          "id": "PG-69AFD1216B",
+          "type": "Delivery mismatch",
+          "title": "Billed quantity exceeds final receipts",
+          "vendors": [
+            "V001"
+          ],
+          "evidence_ids": [
+            "GRN-061",
+            "INV-061",
+            "PO-061"
+          ],
+          "sources": [
+            {
+              "record_id": "PO-061",
+              "document": "synthetic/purchase_orders.json",
+              "row": 61
+            },
+            {
+              "record_id": "INV-061",
+              "document": "synthetic/invoices.json",
+              "row": 61
+            },
+            {
+              "record_id": "GRN-061",
+              "document": "synthetic/deliveries.json",
+              "row": 61
+            }
+          ],
+          "risk_score": 85,
+          "severity": "High",
+          "confidence": 0.9,
+          "confidence_basis": "Heuristic confidence in the observed indicator, not a fraud probability; not calibrated on real-world labels.",
+          "exposure": 19600.0,
+          "explanation": "Unique invoice quantities total 50; final recorded receipts total 30 each.",
+          "next_step": "Confirm all receipts and whether remaining goods are in transit.",
+          "alternative": "Missing or delayed receipt entry can explain the mismatch.",
+          "status": "Open",
+          "human_review_required": true
+        },
+        {
+          "id": "PG-883EACC6B3",
+          "type": "Vendor connection",
+          "title": "Suppliers share a payment destination",
+          "vendors": [
+            "V001",
+            "V002"
+          ],
+          "evidence_ids": [
+            "V001",
+            "V002"
+          ],
+          "sources": [
+            {
+              "record_id": "V001",
+              "document": "synthetic/vendors.json",
+              "row": 1
+            },
+            {
+              "record_id": "V002",
+              "document": "synthetic/vendors.json",
+              "row": 2
+            }
+          ],
+          "risk_score": 80,
+          "severity": "High",
+          "confidence": 0.98,
+          "confidence_basis": "Heuristic confidence in the observed indicator, not a fraud probability; not calibrated on real-world labels.",
+          "exposure": 0,
+          "explanation": "Two or more supplied vendor records share the same nonempty normalized bank token.",
+          "next_step": "Confirm ownership and bank details independently.",
+          "alternative": "Group companies or a payment service may legitimately share an account.",
+          "status": "Open",
+          "human_review_required": true
+        },
+        {
+          "id": "PG-18F4192106",
+          "type": "Bid rotation",
+          "title": "A bidder cohort repeats its winning sequence",
+          "vendors": [
+            "V001",
+            "V002",
+            "V003"
+          ],
+          "evidence_ids": [
+            "BID-001",
+            "BID-002",
+            "BID-003",
+            "BID-004",
+            "BID-005",
+            "BID-006",
+            "BID-007",
+            "BID-008",
+            "BID-009",
+            "BID-010",
+            "BID-011",
+            "BID-012",
+            "BID-013",
+            "BID-014",
+            "BID-015",
+            "BID-016",
+            "BID-017",
+            "BID-018"
+          ],
+          "sources": [
+            {
+              "record_id": "BID-001",
+              "document": "synthetic/bids.json",
+              "row": 1
+            },
+            {
+              "record_id": "BID-002",
+              "document": "synthetic/bids.json",
+              "row": 2
+            },
+            {
+              "record_id": "BID-003",
+              "document": "synthetic/bids.json",
+              "row": 3
+            },
+            {
+              "record_id": "BID-004",
+              "document": "synthetic/bids.json",
+              "row": 4
+            },
+            {
+              "record_id": "BID-005",
+              "document": "synthetic/bids.json",
+              "row": 5
+            },
+            {
+              "record_id": "BID-006",
+              "document": "synthetic/bids.json",
+              "row": 6
+            },
+            {
+              "record_id": "BID-007",
+              "document": "synthetic/bids.json",
+              "row": 7
+            },
+            {
+              "record_id": "BID-008",
+              "document": "synthetic/bids.json",
+              "row": 8
+            },
+            {
+              "record_id": "BID-009",
+              "document": "synthetic/bids.json",
+              "row": 9
+            },
+            {
+              "record_id": "BID-010",
+              "document": "synthetic/bids.json",
+              "row": 10
+            },
+            {
+              "record_id": "BID-011",
+              "document": "synthetic/bids.json",
+              "row": 11
+            },
+            {
+              "record_id": "BID-012",
+              "document": "synthetic/bids.json",
+              "row": 12
+            },
+            {
+              "record_id": "BID-013",
+              "document": "synthetic/bids.json",
+              "row": 13
+            },
+            {
+              "record_id": "BID-014",
+              "document": "synthetic/bids.json",
+              "row": 14
+            },
+            {
+              "record_id": "BID-015",
+              "document": "synthetic/bids.json",
+              "row": 15
+            },
+            {
+              "record_id": "BID-016",
+              "document": "synthetic/bids.json",
+              "row": 16
+            },
+            {
+              "record_id": "BID-017",
+              "document": "synthetic/bids.json",
+              "row": 17
+            },
+            {
+              "record_id": "BID-018",
+              "document": "synthetic/bids.json",
+              "row": 18
+            }
+          ],
+          "risk_score": 76,
+          "severity": "High",
+          "confidence": 0.65,
+          "confidence_basis": "Heuristic confidence in the observed indicator, not a fraud probability; not calibrated on real-world labels.",
+          "exposure": 0,
+          "explanation": "3 co-bidders repeat the same winning order over 6 tenders.",
+          "next_step": "Inspect bids, capacity constraints and ownership relationships.",
+          "alternative": "Specialization or resource constraints can create rotation.",
+          "status": "Open",
+          "human_review_required": true
+        },
+        {
+          "id": "PG-2A8E5E7570",
+          "type": "Price anomaly",
+          "title": "Unit price exceeds historical category median",
+          "vendors": [
+            "V004"
+          ],
+          "evidence_ids": [
+            "PO-001",
+            "PO-002",
+            "PO-003",
+            "PO-004",
+            "PO-005",
+            "PO-006",
+            "PO-007",
+            "PO-008",
+            "PO-009",
+            "PO-010",
+            "PO-011",
+            "PO-012",
+            "PO-013",
+            "PO-014",
+            "PO-015",
+            "PO-016",
+            "PO-017",
+            "PO-018",
+            "PO-019",
+            "PO-020",
+            "PO-021",
+            "PO-022",
+            "PO-023",
+            "PO-024",
+            "PO-025",
+            "PO-026",
+            "PO-027",
+            "PO-028",
+            "PO-029",
+            "PO-030",
+            "PO-031",
+            "PO-032",
+            "PO-033",
+            "PO-034",
+            "PO-035",
+            "PO-036",
+            "PO-037",
+            "PO-038",
+            "PO-039",
+            "PO-040",
+            "PO-041",
+            "PO-042",
+            "PO-043",
+            "PO-044",
+            "PO-045",
+            "PO-046",
+            "PO-047",
+            "PO-048",
+            "PO-049",
+            "PO-050",
+            "PO-051",
+            "PO-052",
+            "PO-053",
+            "PO-054",
+            "PO-055",
+            "PO-056",
+            "PO-057",
+            "PO-058",
+            "PO-059",
+            "PO-060",
+            "PO-061",
+            "PO-064"
+          ],
+          "sources": [
+            {
+              "record_id": "PO-064",
+              "document": "synthetic/purchase_orders.json",
+              "row": 64
+            },
+            {
+              "record_id": "PO-001",
+              "document": "synthetic/purchase_orders.json",
+              "row": 1
+            },
+            {
+              "record_id": "PO-002",
+              "document": "synthetic/purchase_orders.json",
+              "row": 2
+            },
+            {
+              "record_id": "PO-003",
+              "document": "synthetic/purchase_orders.json",
+              "row": 3
+            },
+            {
+              "record_id": "PO-004",
+              "document": "synthetic/purchase_orders.json",
+              "row": 4
+            },
+            {
+              "record_id": "PO-005",
+              "document": "synthetic/purchase_orders.json",
+              "row": 5
+            },
+            {
+              "record_id": "PO-006",
+              "document": "synthetic/purchase_orders.json",
+              "row": 6
+            },
+            {
+              "record_id": "PO-007",
+              "document": "synthetic/purchase_orders.json",
+              "row": 7
+            },
+            {
+              "record_id": "PO-008",
+              "document": "synthetic/purchase_orders.json",
+              "row": 8
+            },
+            {
+              "record_id": "PO-009",
+              "document": "synthetic/purchase_orders.json",
+              "row": 9
+            },
+            {
+              "record_id": "PO-010",
+              "document": "synthetic/purchase_orders.json",
+              "row": 10
+            },
+            {
+              "record_id": "PO-011",
+              "document": "synthetic/purchase_orders.json",
+              "row": 11
+            },
+            {
+              "record_id": "PO-012",
+              "document": "synthetic/purchase_orders.json",
+              "row": 12
+            },
+            {
+              "record_id": "PO-013",
+              "document": "synthetic/purchase_orders.json",
+              "row": 13
+            },
+            {
+              "record_id": "PO-014",
+              "document": "synthetic/purchase_orders.json",
+              "row": 14
+            },
+            {
+              "record_id": "PO-015",
+              "document": "synthetic/purchase_orders.json",
+              "row": 15
+            },
+            {
+              "record_id": "PO-016",
+              "document": "synthetic/purchase_orders.json",
+              "row": 16
+            },
+            {
+              "record_id": "PO-017",
+              "document": "synthetic/purchase_orders.json",
+              "row": 17
+            },
+            {
+              "record_id": "PO-018",
+              "document": "synthetic/purchase_orders.json",
+              "row": 18
+            },
+            {
+              "record_id": "PO-019",
+              "document": "synthetic/purchase_orders.json",
+              "row": 19
+            },
+            {
+              "record_id": "PO-020",
+              "document": "synthetic/purchase_orders.json",
+              "row": 20
+            },
+            {
+              "record_id": "PO-021",
+              "document": "synthetic/purchase_orders.json",
+              "row": 21
+            },
+            {
+              "record_id": "PO-022",
+              "document": "synthetic/purchase_orders.json",
+              "row": 22
+            },
+            {
+              "record_id": "PO-023",
+              "document": "synthetic/purchase_orders.json",
+              "row": 23
+            },
+            {
+              "record_id": "PO-024",
+              "document": "synthetic/purchase_orders.json",
+              "row": 24
+            },
+            {
+              "record_id": "PO-025",
+              "document": "synthetic/purchase_orders.json",
+              "row": 25
+            },
+            {
+              "record_id": "PO-026",
+              "document": "synthetic/purchase_orders.json",
+              "row": 26
+            },
+            {
+              "record_id": "PO-027",
+              "document": "synthetic/purchase_orders.json",
+              "row": 27
+            },
+            {
+              "record_id": "PO-028",
+              "document": "synthetic/purchase_orders.json",
+              "row": 28
+            },
+            {
+              "record_id": "PO-029",
+              "document": "synthetic/purchase_orders.json",
+              "row": 29
+            },
+            {
+              "record_id": "PO-030",
+              "document": "synthetic/purchase_orders.json",
+              "row": 30
+            },
+            {
+              "record_id": "PO-031",
+              "document": "synthetic/purchase_orders.json",
+              "row": 31
+            },
+            {
+              "record_id": "PO-032",
+              "document": "synthetic/purchase_orders.json",
+              "row": 32
+            },
+            {
+              "record_id": "PO-033",
+              "document": "synthetic/purchase_orders.json",
+              "row": 33
+            },
+            {
+              "record_id": "PO-034",
+              "document": "synthetic/purchase_orders.json",
+              "row": 34
+            },
+            {
+              "record_id": "PO-035",
+              "document": "synthetic/purchase_orders.json",
+              "row": 35
+            },
+            {
+              "record_id": "PO-036",
+              "document": "synthetic/purchase_orders.json",
+              "row": 36
+            },
+            {
+              "record_id": "PO-037",
+              "document": "synthetic/purchase_orders.json",
+              "row": 37
+            },
+            {
+              "record_id": "PO-038",
+              "document": "synthetic/purchase_orders.json",
+              "row": 38
+            },
+            {
+              "record_id": "PO-039",
+              "document": "synthetic/purchase_orders.json",
+              "row": 39
+            },
+            {
+              "record_id": "PO-040",
+              "document": "synthetic/purchase_orders.json",
+              "row": 40
+            },
+            {
+              "record_id": "PO-041",
+              "document": "synthetic/purchase_orders.json",
+              "row": 41
+            },
+            {
+              "record_id": "PO-042",
+              "document": "synthetic/purchase_orders.json",
+              "row": 42
+            },
+            {
+              "record_id": "PO-043",
+              "document": "synthetic/purchase_orders.json",
+              "row": 43
+            },
+            {
+              "record_id": "PO-044",
+              "document": "synthetic/purchase_orders.json",
+              "row": 44
+            },
+            {
+              "record_id": "PO-045",
+              "document": "synthetic/purchase_orders.json",
+              "row": 45
+            },
+            {
+              "record_id": "PO-046",
+              "document": "synthetic/purchase_orders.json",
+              "row": 46
+            },
+            {
+              "record_id": "PO-047",
+              "document": "synthetic/purchase_orders.json",
+              "row": 47
+            },
+            {
+              "record_id": "PO-048",
+              "document": "synthetic/purchase_orders.json",
+              "row": 48
+            },
+            {
+              "record_id": "PO-049",
+              "document": "synthetic/purchase_orders.json",
+              "row": 49
+            },
+            {
+              "record_id": "PO-050",
+              "document": "synthetic/purchase_orders.json",
+              "row": 50
+            },
+            {
+              "record_id": "PO-051",
+              "document": "synthetic/purchase_orders.json",
+              "row": 51
+            },
+            {
+              "record_id": "PO-052",
+              "document": "synthetic/purchase_orders.json",
+              "row": 52
+            },
+            {
+              "record_id": "PO-053",
+              "document": "synthetic/purchase_orders.json",
+              "row": 53
+            },
+            {
+              "record_id": "PO-054",
+              "document": "synthetic/purchase_orders.json",
+              "row": 54
+            },
+            {
+              "record_id": "PO-055",
+              "document": "synthetic/purchase_orders.json",
+              "row": 55
+            },
+            {
+              "record_id": "PO-056",
+              "document": "synthetic/purchase_orders.json",
+              "row": 56
+            },
+            {
+              "record_id": "PO-057",
+              "document": "synthetic/purchase_orders.json",
+              "row": 57
+            },
+            {
+              "record_id": "PO-058",
+              "document": "synthetic/purchase_orders.json",
+              "row": 58
+            },
+            {
+              "record_id": "PO-059",
+              "document": "synthetic/purchase_orders.json",
+              "row": 59
+            },
+            {
+              "record_id": "PO-060",
+              "document": "synthetic/purchase_orders.json",
+              "row": 60
+            },
+            {
+              "record_id": "PO-061",
+              "document": "synthetic/purchase_orders.json",
+              "row": 61
+            }
+          ],
+          "risk_score": 72,
+          "severity": "Medium",
+          "confidence": 0.65,
+          "confidence_basis": "Heuristic confidence in the observed indicator, not a fraud probability; not calibrated on real-world labels.",
+          "exposure": 22200.0,
+          "explanation": "Unit price 2,100.00 is 2.12\u00d7 the 61 earlier comparable-category records\u2019 median 990.00.",
+          "next_step": "Verify item specification, unit, tax, freight and quantity comparability.",
+          "alternative": "Specifications, urgent freight or quantity discounts may differ.",
+          "status": "Open",
+          "human_review_required": true
+        }
+      ],
+      "edges": [
+        {
+          "source": "V001",
+          "target": "V002",
+          "label": "Exact normalized bank identifier",
+          "evidence_ids": [
+            "V001",
+            "V002"
+          ]
+        }
+      ],
+      "ml": [
+        {
+          "po_id": "PO-064",
+          "anomaly_score": 0.15573,
+          "outlier": true,
+          "sources": [
+            {
+              "record_id": "PO-064",
+              "document": "synthetic/purchase_orders.json",
+              "row": 64
+            }
+          ]
+        },
+        {
+          "po_id": "PO-062",
+          "anomaly_score": 0.04802,
+          "outlier": true,
+          "sources": [
+            {
+              "record_id": "PO-062",
+              "document": "synthetic/purchase_orders.json",
+              "row": 62
+            }
+          ]
+        },
+        {
+          "po_id": "PO-063",
+          "anomaly_score": 0.02474,
+          "outlier": true,
+          "sources": [
+            {
+              "record_id": "PO-063",
+              "document": "synthetic/purchase_orders.json",
+              "row": 63
+            }
+          ]
+        },
+        {
+          "po_id": "PO-061",
+          "anomaly_score": 0.01073,
+          "outlier": true,
+          "sources": [
+            {
+              "record_id": "PO-061",
+              "document": "synthetic/purchase_orders.json",
+              "row": 61
+            }
+          ]
+        },
+        {
+          "po_id": "PO-008",
+          "anomaly_score": -0.06079,
+          "outlier": false,
+          "sources": [
+            {
+              "record_id": "PO-008",
+              "document": "synthetic/purchase_orders.json",
+              "row": 8
+            }
+          ]
+        }
+      ],
+      "warnings": [],
+      "trace": [
+        {
+          "tool": "integrity",
+          "input_records": 154
+        },
+        {
+          "tool": "reconciliation",
+          "input_records": 191
+        }
+      ],
+      "confidence": 0.65,
+      "confidence_basis": "Minimum indicator confidence; 0 means no positive assertion, not confidence that data is clean.",
+      "human_review_required": true,
+      "decision": "review_required",
+      "summary": {
+        "spend": 1378679.0,
+        "records": 217,
+        "vendors": 8,
+        "open_cases": 5
+      },
+      "threshold": 50000.0,
+      "runtime": {
+        "elapsed_ms": 69.33,
+        "model": "scikit-learn IsolationForest (80 trees, random_state=42); deterministic specialists",
+        "external_api_cost_usd": 0,
+        "cost_scope": "No paid API calls. Local CPU, hosting and energy costs excluded."
+      }
+    },
+    "bid_leveling": {
+      "schema_version": "1.0",
+      "specialist": "bid_leveling",
+      "provenance": "synthetic",
+      "comparison": [
+        {
+          "quote_id": "Q-1",
+          "vendor_id": "SYNTHETIC-SUPPLIER-1",
+          "currency": "INR",
+          "quoted_total": 850000.0,
+          "comparable": false,
+          "gaps": [
+            {
+              "scope_code": "COMMISSIONING",
+              "reason": "missing line",
+              "source": {
+                "record_id": "Q-1",
+                "document": "synthetic/quote-1.json",
+                "row": 1
+              }
+            },
+            {
+              "reason": "commercial exclusions require review",
+              "exclusions": [
+                "Commissioning excluded"
+              ],
+              "source": {
+                "record_id": "Q-1",
+                "document": "synthetic/quote-1.json",
+                "row": 1
+              }
+            }
+          ],
+          "sources": [
+            {
+              "record_id": "Q-1",
+              "document": "synthetic/quote-1.json",
+              "row": 1
+            },
+            {
+              "record_id": "QL-1-1",
+              "document": "synthetic/quote-1.json",
+              "row": 2
+            }
+          ],
+          "confidence": 0.5,
+          "human_review_required": true
+        },
+        {
+          "quote_id": "Q-2",
+          "vendor_id": "SYNTHETIC-SUPPLIER-2",
+          "currency": "INR",
+          "quoted_total": 970000.0,
+          "comparable": true,
+          "gaps": [],
+          "sources": [
+            {
+              "record_id": "Q-2",
+              "document": "synthetic/quote-2.json",
+              "row": 1
+            },
+            {
+              "record_id": "QL-2-1",
+              "document": "synthetic/quote-2.json",
+              "row": 2
+            },
+            {
+              "record_id": "QL-2-2",
+              "document": "synthetic/quote-2.json",
+              "row": 3
+            }
+          ],
+          "confidence": 0.95,
+          "human_review_required": true
+        },
+        {
+          "quote_id": "Q-3",
+          "vendor_id": "SYNTHETIC-SUPPLIER-3",
+          "currency": "INR",
+          "quoted_total": 1030000.0,
+          "comparable": true,
+          "gaps": [],
+          "sources": [
+            {
+              "record_id": "Q-3",
+              "document": "synthetic/quote-3.json",
+              "row": 1
+            },
+            {
+              "record_id": "QL-3-1",
+              "document": "synthetic/quote-3.json",
+              "row": 2
+            },
+            {
+              "record_id": "QL-3-2",
+              "document": "synthetic/quote-3.json",
+              "row": 3
+            }
+          ],
+          "confidence": 0.95,
+          "human_review_required": true
+        }
+      ],
+      "lowest_comparable_quote": "Q-2",
+      "decision": "review_comparable_quotes",
+      "confidence": 0.95,
+      "confidence_basis": "Deterministic completeness of supplied structured scope; excludes technical suitability and real-world validity.",
+      "human_review_required": true,
+      "award_authorized": false,
+      "sources": [
+        {
+          "record_id": "Q-1",
+          "document": "synthetic/quote-1.json",
+          "row": 1
+        },
+        {
+          "record_id": "Q-2",
+          "document": "synthetic/quote-2.json",
+          "row": 1
+        },
+        {
+          "record_id": "Q-3",
+          "document": "synthetic/quote-3.json",
+          "row": 1
+        }
+      ],
+      "runtime": {
+        "elapsed_ms": 0.09,
+        "model": "Deterministic scope comparison; no LLM",
+        "external_api_cost_usd": 0,
+        "cost_scope": "Local compute costs excluded."
+      }
+    },
+    "abstention": {
+      "schema_version": "1.0",
+      "specialist": "bid_leveling",
+      "provenance": "synthetic",
+      "comparison": [
+        {
+          "quote_id": "Q-1",
+          "vendor_id": "SYNTHETIC-SUPPLIER-1",
+          "currency": "INR",
+          "quoted_total": 850000.0,
+          "comparable": false,
+          "gaps": [
+            {
+              "scope_code": "COMMISSIONING",
+              "reason": "missing line",
+              "source": {
+                "record_id": "Q-1",
+                "document": "synthetic/quote-1.json",
+                "row": 1
+              }
+            },
+            {
+              "reason": "commercial exclusions require review",
+              "exclusions": [
+                "Commissioning excluded"
+              ],
+              "source": {
+                "record_id": "Q-1",
+                "document": "synthetic/quote-1.json",
+                "row": 1
+              }
+            }
+          ],
+          "sources": [
+            {
+              "record_id": "Q-1",
+              "document": "synthetic/quote-1.json",
+              "row": 1
+            },
+            {
+              "record_id": "QL-1-1",
+              "document": "synthetic/quote-1.json",
+              "row": 2
+            }
+          ],
+          "confidence": 0.5,
+          "human_review_required": true
+        }
+      ],
+      "lowest_comparable_quote": null,
+      "decision": "abstain_incomplete_scope",
+      "confidence": 0,
+      "confidence_basis": "Deterministic completeness of supplied structured scope; excludes technical suitability and real-world validity.",
+      "human_review_required": true,
+      "award_authorized": false,
+      "sources": [
+        {
+          "record_id": "Q-1",
+          "document": "synthetic/quote-1.json",
+          "row": 1
+        }
+      ],
+      "runtime": {
+        "elapsed_ms": 0.03,
+        "model": "Deterministic scope comparison; no LLM",
+        "external_api_cost_usd": 0,
+        "cost_scope": "Local compute costs excluded."
+      }
+    }
+  }
+}

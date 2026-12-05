@@ -1,0 +1,146 @@
+[
+  {
+    "id": "BID-001",
+    "tender": "T-001",
+    "vendor_id": "V001",
+    "amount": 100000,
+    "winner": true,
+    "date": "2026-10-01"
+  },
+  {
+    "id": "BID-002",
+    "tender": "T-001",
+    "vendor_id": "V002",
+    "amount": 116000,
+    "winner": false,
+    "date": "2026-10-01"
+  },
+  {
+    "id": "BID-003",
+    "tender": "T-001",
+    "vendor_id": "V003",
+    "amount": 117000,
+    "winner": false,
+    "date": "2026-10-01"
+  },
+  {
+    "id": "BID-004",
+    "tender": "T-002",
+    "vendor_id": "V001",
+    "amount": 116000,
+    "winner": false,
+    "date": "2026-10-02"
+  },
+  {
+    "id": "BID-005",
+    "tender": "T-002",
+    "vendor_id": "V002",
+    "amount": 101000,
+    "winner": true,
+    "date": "2026-10-02"
+  },
+  {
+    "id": "BID-006",
+    "tender": "T-002",
+    "vendor_id": "V003",
+    "amount": 118000,
+    "winner": false,
+    "date": "2026-10-02"
+  },
+  {
+    "id": "BID-007",
+    "tender": "T-003",
+    "vendor_id": "V001",
+    "amount": 117000,
+    "winner": false,
+    "date": "2026-10-03"
+  },
+  {
+    "id": "BID-008",
+    "tender": "T-003",
+    "vendor_id": "V002",
+    "amount": 118000,
+    "winner": false,
+    "date": "2026-10-03"
+  },
+  {
+    "id": "BID-009",
+    "tender": "T-003",
+    "vendor_id": "V003",
+    "amount": 102000,
+    "winner": true,
+    "date": "2026-10-03"
+  },
+  {
+    "id": "BID-010",
+    "tender": "T-004",
+    "vendor_id": "V001",
+    "amount": 103000,
+    "winner": true,
+    "date": "2026-10-04"
+  },
+  {
+    "id": "BID-011",
+    "tender": "T-004",
+    "vendor_id": "V002",
+    "amount": 119000,
+    "winner": false,
+    "date": "2026-10-04"
+  },
+  {
+    "id": "BID-012",
+    "tender": "T-004",
+    "vendor_id": "V003",
+    "amount": 120000,
+    "winner": false,
+    "date": "2026-10-04"
+  },
+  {
+    "id": "BID-013",
+    "tender": "T-005",
+    "vendor_id": "V001",
+    "amount": 119000,
+    "winner": false,
+    "date": "2026-10-05"
+  },
+  {
+    "id": "BID-014",
+    "tender": "T-005",
+    "vendor_id": "V002",
+    "amount": 104000,
+    "winner": true,
+    "date": "2026-10-05"
+  },
+  {
+    "id": "BID-015",
+    "tender": "T-005",
+    "vendor_id": "V003",
+    "amount": 121000,
+    "winner": false,
+    "date": "2026-10-05"
+  },
+  {
+    "id": "BID-016",
+    "tender": "T-006",
+    "vendor_id": "V001",
+    "amount": 120000,
+    "winner": false,
+    "date": "2026-10-06"
+  },
+  {
+    "id": "BID-017",
+    "tender": "T-006",
+    "vendor_id": "V002",
+    "amount": 121000,
+    "winner": false,
+    "date": "2026-10-06"
+  },
+  {
+    "id": "BID-018",
+    "tender": "T-006",
+    "vendor_id": "V003",
+    "amount": 105000,
+    "winner": true,
+    "date": "2026-10-06"
+  }
+]

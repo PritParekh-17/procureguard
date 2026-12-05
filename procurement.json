@@ -1,0 +1,2893 @@
+{
+  "schema_version": "1.0",
+  "provenance": "synthetic",
+  "currency": "INR",
+  "vendors": [
+    {
+      "id": "V001",
+      "source": {
+        "document": "synthetic/vendors.json",
+        "row": 1,
+        "page": null
+      },
+      "name": "Aster Electrical",
+      "bank": "BANK-77",
+      "address": "14 Industrial Estate"
+    },
+    {
+      "id": "V002",
+      "source": {
+        "document": "synthetic/vendors.json",
+        "row": 2,
+        "page": null
+      },
+      "name": "Meridian Supplies",
+      "bank": "BANK-77",
+      "address": "14 Industrial Estate"
+    },
+    {
+      "id": "V003",
+      "source": {
+        "document": "synthetic/vendors.json",
+        "row": 3,
+        "page": null
+      },
+      "name": "Cobalt Industrial",
+      "bank": "BANK-03",
+      "address": "27 Business Park"
+    },
+    {
+      "id": "V004",
+      "source": {
+        "document": "synthetic/vendors.json",
+        "row": 4,
+        "page": null
+      },
+      "name": "Northstar Components",
+      "bank": "BANK-04",
+      "address": "36 Business Park"
+    },
+    {
+      "id": "V005",
+      "source": {
+        "document": "synthetic/vendors.json",
+        "row": 5,
+        "page": null
+      },
+      "name": "Vertex Engineering",
+      "bank": "BANK-05",
+      "address": "45 Business Park"
+    },
+    {
+      "id": "V006",
+      "source": {
+        "document": "synthetic/vendors.json",
+        "row": 6,
+        "page": null
+      },
+      "name": "Summit Logistics",
+      "bank": "BANK-06",
+      "address": "54 Business Park"
+    },
+    {
+      "id": "V007",
+      "source": {
+        "document": "synthetic/vendors.json",
+        "row": 7,
+        "page": null
+      },
+      "name": "Orion Materials",
+      "bank": "BANK-07",
+      "address": "63 Business Park"
+    },
+    {
+      "id": "V008",
+      "source": {
+        "document": "synthetic/vendors.json",
+        "row": 8,
+        "page": null
+      },
+      "name": "Pioneer Systems",
+      "bank": "BANK-08",
+      "address": "72 Business Park"
+    }
+  ],
+  "purchase_orders": [
+    {
+      "id": "PO-001",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 1,
+        "page": null
+      },
+      "vendor_id": "V001",
+      "project": "Campus 2",
+      "category": "Circuit breaker",
+      "date": "2026-11-01",
+      "quantity": 30.0,
+      "unit_price": 928.0,
+      "amount": 27840.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-002",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 2,
+        "page": null
+      },
+      "vendor_id": "V002",
+      "project": "Campus 3",
+      "category": "Circuit breaker",
+      "date": "2026-11-02",
+      "quantity": 10.0,
+      "unit_price": 1089.0,
+      "amount": 10890.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-003",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 3,
+        "page": null
+      },
+      "vendor_id": "V003",
+      "project": "Campus 4",
+      "category": "Circuit breaker",
+      "date": "2026-11-03",
+      "quantity": 18.0,
+      "unit_price": 962.0,
+      "amount": 17316.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-004",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 4,
+        "page": null
+      },
+      "vendor_id": "V004",
+      "project": "Campus 5",
+      "category": "Circuit breaker",
+      "date": "2026-11-04",
+      "quantity": 17.0,
+      "unit_price": 935.0,
+      "amount": 15895.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-005",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 5,
+        "page": null
+      },
+      "vendor_id": "V005",
+      "project": "Campus 1",
+      "category": "Circuit breaker",
+      "date": "2026-11-05",
+      "quantity": 13.0,
+      "unit_price": 1073.0,
+      "amount": 13949.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-006",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 6,
+        "page": null
+      },
+      "vendor_id": "V006",
+      "project": "Campus 2",
+      "category": "Circuit breaker",
+      "date": "2026-11-06",
+      "quantity": 27.0,
+      "unit_price": 922.0,
+      "amount": 24894.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-007",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 7,
+        "page": null
+      },
+      "vendor_id": "V007",
+      "project": "Campus 3",
+      "category": "Circuit breaker",
+      "date": "2026-11-07",
+      "quantity": 28.0,
+      "unit_price": 1008.0,
+      "amount": 28224.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-008",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 8,
+        "page": null
+      },
+      "vendor_id": "V008",
+      "project": "Campus 4",
+      "category": "Circuit breaker",
+      "date": "2026-11-08",
+      "quantity": 11.0,
+      "unit_price": 907.0,
+      "amount": 9977.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-009",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 9,
+        "page": null
+      },
+      "vendor_id": "V001",
+      "project": "Campus 5",
+      "category": "Circuit breaker",
+      "date": "2026-11-09",
+      "quantity": 12.0,
+      "unit_price": 955.0,
+      "amount": 11460.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-010",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 10,
+        "page": null
+      },
+      "vendor_id": "V002",
+      "project": "Campus 1",
+      "category": "Circuit breaker",
+      "date": "2026-11-10",
+      "quantity": 17.0,
+      "unit_price": 1029.0,
+      "amount": 17493.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-011",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 11,
+        "page": null
+      },
+      "vendor_id": "V003",
+      "project": "Campus 2",
+      "category": "Circuit breaker",
+      "date": "2026-11-11",
+      "quantity": 29.0,
+      "unit_price": 906.0,
+      "amount": 26274.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-012",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 12,
+        "page": null
+      },
+      "vendor_id": "V004",
+      "project": "Campus 3",
+      "category": "Circuit breaker",
+      "date": "2026-11-12",
+      "quantity": 27.0,
+      "unit_price": 950.0,
+      "amount": 25650.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-013",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 13,
+        "page": null
+      },
+      "vendor_id": "V005",
+      "project": "Campus 4",
+      "category": "Circuit breaker",
+      "date": "2026-11-13",
+      "quantity": 30.0,
+      "unit_price": 1079.0,
+      "amount": 32370.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-014",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 14,
+        "page": null
+      },
+      "vendor_id": "V006",
+      "project": "Campus 5",
+      "category": "Circuit breaker",
+      "date": "2026-11-14",
+      "quantity": 27.0,
+      "unit_price": 1007.0,
+      "amount": 27189.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-015",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 15,
+        "page": null
+      },
+      "vendor_id": "V007",
+      "project": "Campus 1",
+      "category": "Circuit breaker",
+      "date": "2026-11-15",
+      "quantity": 17.0,
+      "unit_price": 1014.0,
+      "amount": 17238.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-016",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 16,
+        "page": null
+      },
+      "vendor_id": "V008",
+      "project": "Campus 2",
+      "category": "Circuit breaker",
+      "date": "2026-11-16",
+      "quantity": 28.0,
+      "unit_price": 971.0,
+      "amount": 27188.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-017",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 17,
+        "page": null
+      },
+      "vendor_id": "V001",
+      "project": "Campus 3",
+      "category": "Circuit breaker",
+      "date": "2026-11-17",
+      "quantity": 10.0,
+      "unit_price": 1094.0,
+      "amount": 10940.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-018",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 18,
+        "page": null
+      },
+      "vendor_id": "V002",
+      "project": "Campus 4",
+      "category": "Circuit breaker",
+      "date": "2026-11-18",
+      "quantity": 15.0,
+      "unit_price": 1078.0,
+      "amount": 16170.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-019",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 19,
+        "page": null
+      },
+      "vendor_id": "V003",
+      "project": "Campus 5",
+      "category": "Circuit breaker",
+      "date": "2026-11-19",
+      "quantity": 23.0,
+      "unit_price": 987.0,
+      "amount": 22701.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-020",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 20,
+        "page": null
+      },
+      "vendor_id": "V004",
+      "project": "Campus 1",
+      "category": "Circuit breaker",
+      "date": "2026-11-20",
+      "quantity": 18.0,
+      "unit_price": 939.0,
+      "amount": 16902.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-021",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 21,
+        "page": null
+      },
+      "vendor_id": "V005",
+      "project": "Campus 2",
+      "category": "Circuit breaker",
+      "date": "2026-11-21",
+      "quantity": 16.0,
+      "unit_price": 1095.0,
+      "amount": 17520.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-022",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 22,
+        "page": null
+      },
+      "vendor_id": "V006",
+      "project": "Campus 3",
+      "category": "Circuit breaker",
+      "date": "2026-11-22",
+      "quantity": 20.0,
+      "unit_price": 926.0,
+      "amount": 18520.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-023",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 23,
+        "page": null
+      },
+      "vendor_id": "V007",
+      "project": "Campus 4",
+      "category": "Circuit breaker",
+      "date": "2026-11-23",
+      "quantity": 12.0,
+      "unit_price": 997.0,
+      "amount": 11964.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-024",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 24,
+        "page": null
+      },
+      "vendor_id": "V008",
+      "project": "Campus 5",
+      "category": "Circuit breaker",
+      "date": "2026-11-24",
+      "quantity": 13.0,
+      "unit_price": 991.0,
+      "amount": 12883.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-025",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 25,
+        "page": null
+      },
+      "vendor_id": "V001",
+      "project": "Campus 1",
+      "category": "Circuit breaker",
+      "date": "2026-11-25",
+      "quantity": 21.0,
+      "unit_price": 1054.0,
+      "amount": 22134.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-026",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 26,
+        "page": null
+      },
+      "vendor_id": "V002",
+      "project": "Campus 2",
+      "category": "Circuit breaker",
+      "date": "2026-11-26",
+      "quantity": 18.0,
+      "unit_price": 911.0,
+      "amount": 16398.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-027",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 27,
+        "page": null
+      },
+      "vendor_id": "V003",
+      "project": "Campus 3",
+      "category": "Circuit breaker",
+      "date": "2026-11-27",
+      "quantity": 24.0,
+      "unit_price": 1037.0,
+      "amount": 24888.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-028",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 28,
+        "page": null
+      },
+      "vendor_id": "V004",
+      "project": "Campus 4",
+      "category": "Circuit breaker",
+      "date": "2026-11-28",
+      "quantity": 13.0,
+      "unit_price": 996.0,
+      "amount": 12948.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-029",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 29,
+        "page": null
+      },
+      "vendor_id": "V005",
+      "project": "Campus 5",
+      "category": "Circuit breaker",
+      "date": "2026-11-01",
+      "quantity": 12.0,
+      "unit_price": 1041.0,
+      "amount": 12492.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-030",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 30,
+        "page": null
+      },
+      "vendor_id": "V006",
+      "project": "Campus 1",
+      "category": "Circuit breaker",
+      "date": "2026-11-02",
+      "quantity": 19.0,
+      "unit_price": 1060.0,
+      "amount": 20140.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-031",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 31,
+        "page": null
+      },
+      "vendor_id": "V007",
+      "project": "Campus 2",
+      "category": "Circuit breaker",
+      "date": "2026-11-03",
+      "quantity": 29.0,
+      "unit_price": 992.0,
+      "amount": 28768.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-032",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 32,
+        "page": null
+      },
+      "vendor_id": "V008",
+      "project": "Campus 3",
+      "category": "Circuit breaker",
+      "date": "2026-11-04",
+      "quantity": 28.0,
+      "unit_price": 949.0,
+      "amount": 26572.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-033",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 33,
+        "page": null
+      },
+      "vendor_id": "V001",
+      "project": "Campus 4",
+      "category": "Circuit breaker",
+      "date": "2026-11-05",
+      "quantity": 12.0,
+      "unit_price": 911.0,
+      "amount": 10932.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-034",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 34,
+        "page": null
+      },
+      "vendor_id": "V002",
+      "project": "Campus 5",
+      "category": "Circuit breaker",
+      "date": "2026-11-06",
+      "quantity": 17.0,
+      "unit_price": 1097.0,
+      "amount": 18649.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-035",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 35,
+        "page": null
+      },
+      "vendor_id": "V003",
+      "project": "Campus 1",
+      "category": "Circuit breaker",
+      "date": "2026-11-07",
+      "quantity": 19.0,
+      "unit_price": 920.0,
+      "amount": 17480.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-036",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 36,
+        "page": null
+      },
+      "vendor_id": "V004",
+      "project": "Campus 2",
+      "category": "Circuit breaker",
+      "date": "2026-11-08",
+      "quantity": 17.0,
+      "unit_price": 925.0,
+      "amount": 15725.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-037",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 37,
+        "page": null
+      },
+      "vendor_id": "V005",
+      "project": "Campus 3",
+      "category": "Circuit breaker",
+      "date": "2026-11-09",
+      "quantity": 22.0,
+      "unit_price": 971.0,
+      "amount": 21362.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-038",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 38,
+        "page": null
+      },
+      "vendor_id": "V006",
+      "project": "Campus 4",
+      "category": "Circuit breaker",
+      "date": "2026-11-10",
+      "quantity": 24.0,
+      "unit_price": 1062.0,
+      "amount": 25488.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-039",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 39,
+        "page": null
+      },
+      "vendor_id": "V007",
+      "project": "Campus 5",
+      "category": "Circuit breaker",
+      "date": "2026-11-11",
+      "quantity": 21.0,
+      "unit_price": 941.0,
+      "amount": 19761.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-040",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 40,
+        "page": null
+      },
+      "vendor_id": "V008",
+      "project": "Campus 1",
+      "category": "Circuit breaker",
+      "date": "2026-11-12",
+      "quantity": 21.0,
+      "unit_price": 990.0,
+      "amount": 20790.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-041",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 41,
+        "page": null
+      },
+      "vendor_id": "V001",
+      "project": "Campus 2",
+      "category": "Circuit breaker",
+      "date": "2026-11-13",
+      "quantity": 16.0,
+      "unit_price": 1071.0,
+      "amount": 17136.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-042",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 42,
+        "page": null
+      },
+      "vendor_id": "V002",
+      "project": "Campus 3",
+      "category": "Circuit breaker",
+      "date": "2026-11-14",
+      "quantity": 18.0,
+      "unit_price": 1079.0,
+      "amount": 19422.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-043",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 43,
+        "page": null
+      },
+      "vendor_id": "V003",
+      "project": "Campus 4",
+      "category": "Circuit breaker",
+      "date": "2026-11-15",
+      "quantity": 30.0,
+      "unit_price": 918.0,
+      "amount": 27540.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-044",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 44,
+        "page": null
+      },
+      "vendor_id": "V004",
+      "project": "Campus 5",
+      "category": "Circuit breaker",
+      "date": "2026-11-16",
+      "quantity": 29.0,
+      "unit_price": 1062.0,
+      "amount": 30798.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-045",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 45,
+        "page": null
+      },
+      "vendor_id": "V005",
+      "project": "Campus 1",
+      "category": "Circuit breaker",
+      "date": "2026-11-17",
+      "quantity": 15.0,
+      "unit_price": 1036.0,
+      "amount": 15540.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-046",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 46,
+        "page": null
+      },
+      "vendor_id": "V006",
+      "project": "Campus 2",
+      "category": "Circuit breaker",
+      "date": "2026-11-18",
+      "quantity": 17.0,
+      "unit_price": 941.0,
+      "amount": 15997.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-047",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 47,
+        "page": null
+      },
+      "vendor_id": "V007",
+      "project": "Campus 3",
+      "category": "Circuit breaker",
+      "date": "2026-11-19",
+      "quantity": 24.0,
+      "unit_price": 997.0,
+      "amount": 23928.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-048",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 48,
+        "page": null
+      },
+      "vendor_id": "V008",
+      "project": "Campus 4",
+      "category": "Circuit breaker",
+      "date": "2026-11-20",
+      "quantity": 18.0,
+      "unit_price": 1063.0,
+      "amount": 19134.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-049",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 49,
+        "page": null
+      },
+      "vendor_id": "V001",
+      "project": "Campus 5",
+      "category": "Circuit breaker",
+      "date": "2026-11-21",
+      "quantity": 27.0,
+      "unit_price": 956.0,
+      "amount": 25812.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-050",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 50,
+        "page": null
+      },
+      "vendor_id": "V002",
+      "project": "Campus 1",
+      "category": "Circuit breaker",
+      "date": "2026-11-22",
+      "quantity": 20.0,
+      "unit_price": 1096.0,
+      "amount": 21920.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-051",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 51,
+        "page": null
+      },
+      "vendor_id": "V003",
+      "project": "Campus 2",
+      "category": "Circuit breaker",
+      "date": "2026-11-23",
+      "quantity": 11.0,
+      "unit_price": 958.0,
+      "amount": 10538.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-052",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 52,
+        "page": null
+      },
+      "vendor_id": "V004",
+      "project": "Campus 3",
+      "category": "Circuit breaker",
+      "date": "2026-11-24",
+      "quantity": 11.0,
+      "unit_price": 980.0,
+      "amount": 10780.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-053",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 53,
+        "page": null
+      },
+      "vendor_id": "V005",
+      "project": "Campus 4",
+      "category": "Circuit breaker",
+      "date": "2026-11-25",
+      "quantity": 22.0,
+      "unit_price": 968.0,
+      "amount": 21296.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-054",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 54,
+        "page": null
+      },
+      "vendor_id": "V006",
+      "project": "Campus 5",
+      "category": "Circuit breaker",
+      "date": "2026-11-26",
+      "quantity": 12.0,
+      "unit_price": 954.0,
+      "amount": 11448.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-055",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 55,
+        "page": null
+      },
+      "vendor_id": "V007",
+      "project": "Campus 1",
+      "category": "Circuit breaker",
+      "date": "2026-11-27",
+      "quantity": 28.0,
+      "unit_price": 1083.0,
+      "amount": 30324.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-056",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 56,
+        "page": null
+      },
+      "vendor_id": "V008",
+      "project": "Campus 2",
+      "category": "Circuit breaker",
+      "date": "2026-11-28",
+      "quantity": 20.0,
+      "unit_price": 954.0,
+      "amount": 19080.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-057",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 57,
+        "page": null
+      },
+      "vendor_id": "V001",
+      "project": "Campus 3",
+      "category": "Circuit breaker",
+      "date": "2026-11-01",
+      "quantity": 30.0,
+      "unit_price": 1027.0,
+      "amount": 30810.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-058",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 58,
+        "page": null
+      },
+      "vendor_id": "V002",
+      "project": "Campus 4",
+      "category": "Circuit breaker",
+      "date": "2026-11-02",
+      "quantity": 22.0,
+      "unit_price": 1064.0,
+      "amount": 23408.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-059",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 59,
+        "page": null
+      },
+      "vendor_id": "V003",
+      "project": "Campus 5",
+      "category": "Circuit breaker",
+      "date": "2026-11-03",
+      "quantity": 24.0,
+      "unit_price": 936.0,
+      "amount": 22464.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-060",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 60,
+        "page": null
+      },
+      "vendor_id": "V004",
+      "project": "Campus 1",
+      "category": "Circuit breaker",
+      "date": "2026-11-04",
+      "quantity": 18.0,
+      "unit_price": 935.0,
+      "amount": 16830.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-061",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 61,
+        "page": null
+      },
+      "vendor_id": "V001",
+      "project": "Data Centre Alpha",
+      "category": "Circuit breaker",
+      "date": "2026-12-01",
+      "quantity": 50.0,
+      "unit_price": 980.0,
+      "amount": 49000.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-062",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 62,
+        "page": null
+      },
+      "vendor_id": "V001",
+      "project": "Data Centre Alpha",
+      "category": "Circuit breaker",
+      "date": "2026-12-02",
+      "quantity": 50.0,
+      "unit_price": 960.0,
+      "amount": 48000.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-063",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 63,
+        "page": null
+      },
+      "vendor_id": "V001",
+      "project": "Data Centre Alpha",
+      "category": "Circuit breaker",
+      "date": "2026-12-03",
+      "quantity": 50.0,
+      "unit_price": 990.0,
+      "amount": 49500.0,
+      "unit": "each"
+    },
+    {
+      "id": "PO-064",
+      "source": {
+        "document": "synthetic/purchase_orders.json",
+        "row": 64,
+        "page": null
+      },
+      "vendor_id": "V004",
+      "project": "Campus 4",
+      "category": "Circuit breaker",
+      "date": "2026-12-03",
+      "quantity": 20.0,
+      "unit_price": 2100.0,
+      "amount": 42000.0,
+      "unit": "each"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "INV-001",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 1,
+        "page": null
+      },
+      "number": "BILL-001",
+      "po_id": "PO-001",
+      "vendor_id": "V001",
+      "quantity": 30.0,
+      "amount": 27840.0
+    },
+    {
+      "id": "INV-002",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 2,
+        "page": null
+      },
+      "number": "BILL-002",
+      "po_id": "PO-002",
+      "vendor_id": "V002",
+      "quantity": 10.0,
+      "amount": 10890.0
+    },
+    {
+      "id": "INV-003",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 3,
+        "page": null
+      },
+      "number": "BILL-003",
+      "po_id": "PO-003",
+      "vendor_id": "V003",
+      "quantity": 18.0,
+      "amount": 17316.0
+    },
+    {
+      "id": "INV-004",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 4,
+        "page": null
+      },
+      "number": "BILL-004",
+      "po_id": "PO-004",
+      "vendor_id": "V004",
+      "quantity": 17.0,
+      "amount": 15895.0
+    },
+    {
+      "id": "INV-005",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 5,
+        "page": null
+      },
+      "number": "BILL-005",
+      "po_id": "PO-005",
+      "vendor_id": "V005",
+      "quantity": 13.0,
+      "amount": 13949.0
+    },
+    {
+      "id": "INV-006",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 6,
+        "page": null
+      },
+      "number": "BILL-006",
+      "po_id": "PO-006",
+      "vendor_id": "V006",
+      "quantity": 27.0,
+      "amount": 24894.0
+    },
+    {
+      "id": "INV-007",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 7,
+        "page": null
+      },
+      "number": "BILL-007",
+      "po_id": "PO-007",
+      "vendor_id": "V007",
+      "quantity": 28.0,
+      "amount": 28224.0
+    },
+    {
+      "id": "INV-008",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 8,
+        "page": null
+      },
+      "number": "BILL-008",
+      "po_id": "PO-008",
+      "vendor_id": "V008",
+      "quantity": 11.0,
+      "amount": 9977.0
+    },
+    {
+      "id": "INV-009",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 9,
+        "page": null
+      },
+      "number": "BILL-009",
+      "po_id": "PO-009",
+      "vendor_id": "V001",
+      "quantity": 12.0,
+      "amount": 11460.0
+    },
+    {
+      "id": "INV-010",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 10,
+        "page": null
+      },
+      "number": "BILL-010",
+      "po_id": "PO-010",
+      "vendor_id": "V002",
+      "quantity": 17.0,
+      "amount": 17493.0
+    },
+    {
+      "id": "INV-011",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 11,
+        "page": null
+      },
+      "number": "BILL-011",
+      "po_id": "PO-011",
+      "vendor_id": "V003",
+      "quantity": 29.0,
+      "amount": 26274.0
+    },
+    {
+      "id": "INV-012",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 12,
+        "page": null
+      },
+      "number": "BILL-012",
+      "po_id": "PO-012",
+      "vendor_id": "V004",
+      "quantity": 27.0,
+      "amount": 25650.0
+    },
+    {
+      "id": "INV-013",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 13,
+        "page": null
+      },
+      "number": "BILL-013",
+      "po_id": "PO-013",
+      "vendor_id": "V005",
+      "quantity": 30.0,
+      "amount": 32370.0
+    },
+    {
+      "id": "INV-014",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 14,
+        "page": null
+      },
+      "number": "BILL-014",
+      "po_id": "PO-014",
+      "vendor_id": "V006",
+      "quantity": 27.0,
+      "amount": 27189.0
+    },
+    {
+      "id": "INV-015",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 15,
+        "page": null
+      },
+      "number": "BILL-015",
+      "po_id": "PO-015",
+      "vendor_id": "V007",
+      "quantity": 17.0,
+      "amount": 17238.0
+    },
+    {
+      "id": "INV-016",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 16,
+        "page": null
+      },
+      "number": "BILL-016",
+      "po_id": "PO-016",
+      "vendor_id": "V008",
+      "quantity": 28.0,
+      "amount": 27188.0
+    },
+    {
+      "id": "INV-017",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 17,
+        "page": null
+      },
+      "number": "BILL-017",
+      "po_id": "PO-017",
+      "vendor_id": "V001",
+      "quantity": 10.0,
+      "amount": 10940.0
+    },
+    {
+      "id": "INV-018",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 18,
+        "page": null
+      },
+      "number": "BILL-018",
+      "po_id": "PO-018",
+      "vendor_id": "V002",
+      "quantity": 15.0,
+      "amount": 16170.0
+    },
+    {
+      "id": "INV-019",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 19,
+        "page": null
+      },
+      "number": "BILL-019",
+      "po_id": "PO-019",
+      "vendor_id": "V003",
+      "quantity": 23.0,
+      "amount": 22701.0
+    },
+    {
+      "id": "INV-020",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 20,
+        "page": null
+      },
+      "number": "BILL-020",
+      "po_id": "PO-020",
+      "vendor_id": "V004",
+      "quantity": 18.0,
+      "amount": 16902.0
+    },
+    {
+      "id": "INV-021",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 21,
+        "page": null
+      },
+      "number": "BILL-021",
+      "po_id": "PO-021",
+      "vendor_id": "V005",
+      "quantity": 16.0,
+      "amount": 17520.0
+    },
+    {
+      "id": "INV-022",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 22,
+        "page": null
+      },
+      "number": "BILL-022",
+      "po_id": "PO-022",
+      "vendor_id": "V006",
+      "quantity": 20.0,
+      "amount": 18520.0
+    },
+    {
+      "id": "INV-023",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 23,
+        "page": null
+      },
+      "number": "BILL-023",
+      "po_id": "PO-023",
+      "vendor_id": "V007",
+      "quantity": 12.0,
+      "amount": 11964.0
+    },
+    {
+      "id": "INV-024",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 24,
+        "page": null
+      },
+      "number": "BILL-024",
+      "po_id": "PO-024",
+      "vendor_id": "V008",
+      "quantity": 13.0,
+      "amount": 12883.0
+    },
+    {
+      "id": "INV-025",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 25,
+        "page": null
+      },
+      "number": "BILL-025",
+      "po_id": "PO-025",
+      "vendor_id": "V001",
+      "quantity": 21.0,
+      "amount": 22134.0
+    },
+    {
+      "id": "INV-026",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 26,
+        "page": null
+      },
+      "number": "BILL-026",
+      "po_id": "PO-026",
+      "vendor_id": "V002",
+      "quantity": 18.0,
+      "amount": 16398.0
+    },
+    {
+      "id": "INV-027",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 27,
+        "page": null
+      },
+      "number": "BILL-027",
+      "po_id": "PO-027",
+      "vendor_id": "V003",
+      "quantity": 24.0,
+      "amount": 24888.0
+    },
+    {
+      "id": "INV-028",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 28,
+        "page": null
+      },
+      "number": "BILL-028",
+      "po_id": "PO-028",
+      "vendor_id": "V004",
+      "quantity": 13.0,
+      "amount": 12948.0
+    },
+    {
+      "id": "INV-029",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 29,
+        "page": null
+      },
+      "number": "BILL-029",
+      "po_id": "PO-029",
+      "vendor_id": "V005",
+      "quantity": 12.0,
+      "amount": 12492.0
+    },
+    {
+      "id": "INV-030",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 30,
+        "page": null
+      },
+      "number": "BILL-030",
+      "po_id": "PO-030",
+      "vendor_id": "V006",
+      "quantity": 19.0,
+      "amount": 20140.0
+    },
+    {
+      "id": "INV-031",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 31,
+        "page": null
+      },
+      "number": "BILL-031",
+      "po_id": "PO-031",
+      "vendor_id": "V007",
+      "quantity": 29.0,
+      "amount": 28768.0
+    },
+    {
+      "id": "INV-032",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 32,
+        "page": null
+      },
+      "number": "BILL-032",
+      "po_id": "PO-032",
+      "vendor_id": "V008",
+      "quantity": 28.0,
+      "amount": 26572.0
+    },
+    {
+      "id": "INV-033",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 33,
+        "page": null
+      },
+      "number": "BILL-033",
+      "po_id": "PO-033",
+      "vendor_id": "V001",
+      "quantity": 12.0,
+      "amount": 10932.0
+    },
+    {
+      "id": "INV-034",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 34,
+        "page": null
+      },
+      "number": "BILL-034",
+      "po_id": "PO-034",
+      "vendor_id": "V002",
+      "quantity": 17.0,
+      "amount": 18649.0
+    },
+    {
+      "id": "INV-035",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 35,
+        "page": null
+      },
+      "number": "BILL-035",
+      "po_id": "PO-035",
+      "vendor_id": "V003",
+      "quantity": 19.0,
+      "amount": 17480.0
+    },
+    {
+      "id": "INV-036",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 36,
+        "page": null
+      },
+      "number": "BILL-036",
+      "po_id": "PO-036",
+      "vendor_id": "V004",
+      "quantity": 17.0,
+      "amount": 15725.0
+    },
+    {
+      "id": "INV-037",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 37,
+        "page": null
+      },
+      "number": "BILL-037",
+      "po_id": "PO-037",
+      "vendor_id": "V005",
+      "quantity": 22.0,
+      "amount": 21362.0
+    },
+    {
+      "id": "INV-038",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 38,
+        "page": null
+      },
+      "number": "BILL-038",
+      "po_id": "PO-038",
+      "vendor_id": "V006",
+      "quantity": 24.0,
+      "amount": 25488.0
+    },
+    {
+      "id": "INV-039",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 39,
+        "page": null
+      },
+      "number": "BILL-039",
+      "po_id": "PO-039",
+      "vendor_id": "V007",
+      "quantity": 21.0,
+      "amount": 19761.0
+    },
+    {
+      "id": "INV-040",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 40,
+        "page": null
+      },
+      "number": "BILL-040",
+      "po_id": "PO-040",
+      "vendor_id": "V008",
+      "quantity": 21.0,
+      "amount": 20790.0
+    },
+    {
+      "id": "INV-041",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 41,
+        "page": null
+      },
+      "number": "BILL-041",
+      "po_id": "PO-041",
+      "vendor_id": "V001",
+      "quantity": 16.0,
+      "amount": 17136.0
+    },
+    {
+      "id": "INV-042",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 42,
+        "page": null
+      },
+      "number": "BILL-042",
+      "po_id": "PO-042",
+      "vendor_id": "V002",
+      "quantity": 18.0,
+      "amount": 19422.0
+    },
+    {
+      "id": "INV-043",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 43,
+        "page": null
+      },
+      "number": "BILL-043",
+      "po_id": "PO-043",
+      "vendor_id": "V003",
+      "quantity": 30.0,
+      "amount": 27540.0
+    },
+    {
+      "id": "INV-044",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 44,
+        "page": null
+      },
+      "number": "BILL-044",
+      "po_id": "PO-044",
+      "vendor_id": "V004",
+      "quantity": 29.0,
+      "amount": 30798.0
+    },
+    {
+      "id": "INV-045",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 45,
+        "page": null
+      },
+      "number": "BILL-045",
+      "po_id": "PO-045",
+      "vendor_id": "V005",
+      "quantity": 15.0,
+      "amount": 15540.0
+    },
+    {
+      "id": "INV-046",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 46,
+        "page": null
+      },
+      "number": "BILL-046",
+      "po_id": "PO-046",
+      "vendor_id": "V006",
+      "quantity": 17.0,
+      "amount": 15997.0
+    },
+    {
+      "id": "INV-047",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 47,
+        "page": null
+      },
+      "number": "BILL-047",
+      "po_id": "PO-047",
+      "vendor_id": "V007",
+      "quantity": 24.0,
+      "amount": 23928.0
+    },
+    {
+      "id": "INV-048",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 48,
+        "page": null
+      },
+      "number": "BILL-048",
+      "po_id": "PO-048",
+      "vendor_id": "V008",
+      "quantity": 18.0,
+      "amount": 19134.0
+    },
+    {
+      "id": "INV-049",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 49,
+        "page": null
+      },
+      "number": "BILL-049",
+      "po_id": "PO-049",
+      "vendor_id": "V001",
+      "quantity": 27.0,
+      "amount": 25812.0
+    },
+    {
+      "id": "INV-050",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 50,
+        "page": null
+      },
+      "number": "BILL-050",
+      "po_id": "PO-050",
+      "vendor_id": "V002",
+      "quantity": 20.0,
+      "amount": 21920.0
+    },
+    {
+      "id": "INV-051",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 51,
+        "page": null
+      },
+      "number": "BILL-051",
+      "po_id": "PO-051",
+      "vendor_id": "V003",
+      "quantity": 11.0,
+      "amount": 10538.0
+    },
+    {
+      "id": "INV-052",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 52,
+        "page": null
+      },
+      "number": "BILL-052",
+      "po_id": "PO-052",
+      "vendor_id": "V004",
+      "quantity": 11.0,
+      "amount": 10780.0
+    },
+    {
+      "id": "INV-053",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 53,
+        "page": null
+      },
+      "number": "BILL-053",
+      "po_id": "PO-053",
+      "vendor_id": "V005",
+      "quantity": 22.0,
+      "amount": 21296.0
+    },
+    {
+      "id": "INV-054",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 54,
+        "page": null
+      },
+      "number": "BILL-054",
+      "po_id": "PO-054",
+      "vendor_id": "V006",
+      "quantity": 12.0,
+      "amount": 11448.0
+    },
+    {
+      "id": "INV-055",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 55,
+        "page": null
+      },
+      "number": "BILL-055",
+      "po_id": "PO-055",
+      "vendor_id": "V007",
+      "quantity": 28.0,
+      "amount": 30324.0
+    },
+    {
+      "id": "INV-056",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 56,
+        "page": null
+      },
+      "number": "BILL-056",
+      "po_id": "PO-056",
+      "vendor_id": "V008",
+      "quantity": 20.0,
+      "amount": 19080.0
+    },
+    {
+      "id": "INV-057",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 57,
+        "page": null
+      },
+      "number": "BILL-057",
+      "po_id": "PO-057",
+      "vendor_id": "V001",
+      "quantity": 30.0,
+      "amount": 30810.0
+    },
+    {
+      "id": "INV-058",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 58,
+        "page": null
+      },
+      "number": "BILL-058",
+      "po_id": "PO-058",
+      "vendor_id": "V002",
+      "quantity": 22.0,
+      "amount": 23408.0
+    },
+    {
+      "id": "INV-059",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 59,
+        "page": null
+      },
+      "number": "BILL-059",
+      "po_id": "PO-059",
+      "vendor_id": "V003",
+      "quantity": 24.0,
+      "amount": 22464.0
+    },
+    {
+      "id": "INV-060",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 60,
+        "page": null
+      },
+      "number": "BILL-060",
+      "po_id": "PO-060",
+      "vendor_id": "V004",
+      "quantity": 18.0,
+      "amount": 16830.0
+    },
+    {
+      "id": "INV-061",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 61,
+        "page": null
+      },
+      "number": "ALPHA-61",
+      "po_id": "PO-061",
+      "vendor_id": "V001",
+      "quantity": 50.0,
+      "amount": 49000.0
+    },
+    {
+      "id": "INV-062",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 62,
+        "page": null
+      },
+      "number": "ALPHA-62",
+      "po_id": "PO-062",
+      "vendor_id": "V001",
+      "quantity": 50.0,
+      "amount": 48000.0
+    },
+    {
+      "id": "INV-063",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 63,
+        "page": null
+      },
+      "number": "ALPHA-63",
+      "po_id": "PO-063",
+      "vendor_id": "V001",
+      "quantity": 50.0,
+      "amount": 49500.0
+    },
+    {
+      "id": "INV-064",
+      "source": {
+        "document": "synthetic/invoices.json",
+        "row": 64,
+        "page": null
+      },
+      "number": "ALPHA-61",
+      "po_id": "PO-061",
+      "vendor_id": "V001",
+      "quantity": 50.0,
+      "amount": 49000.0
+    }
+  ],
+  "deliveries": [
+    {
+      "id": "GRN-001",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 1,
+        "page": null
+      },
+      "po_id": "PO-001",
+      "quantity": 30.0,
+      "final": true
+    },
+    {
+      "id": "GRN-002",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 2,
+        "page": null
+      },
+      "po_id": "PO-002",
+      "quantity": 10.0,
+      "final": true
+    },
+    {
+      "id": "GRN-003",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 3,
+        "page": null
+      },
+      "po_id": "PO-003",
+      "quantity": 18.0,
+      "final": true
+    },
+    {
+      "id": "GRN-004",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 4,
+        "page": null
+      },
+      "po_id": "PO-004",
+      "quantity": 17.0,
+      "final": true
+    },
+    {
+      "id": "GRN-005",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 5,
+        "page": null
+      },
+      "po_id": "PO-005",
+      "quantity": 13.0,
+      "final": true
+    },
+    {
+      "id": "GRN-006",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 6,
+        "page": null
+      },
+      "po_id": "PO-006",
+      "quantity": 27.0,
+      "final": true
+    },
+    {
+      "id": "GRN-007",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 7,
+        "page": null
+      },
+      "po_id": "PO-007",
+      "quantity": 28.0,
+      "final": true
+    },
+    {
+      "id": "GRN-008",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 8,
+        "page": null
+      },
+      "po_id": "PO-008",
+      "quantity": 11.0,
+      "final": true
+    },
+    {
+      "id": "GRN-009",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 9,
+        "page": null
+      },
+      "po_id": "PO-009",
+      "quantity": 12.0,
+      "final": true
+    },
+    {
+      "id": "GRN-010",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 10,
+        "page": null
+      },
+      "po_id": "PO-010",
+      "quantity": 17.0,
+      "final": true
+    },
+    {
+      "id": "GRN-011",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 11,
+        "page": null
+      },
+      "po_id": "PO-011",
+      "quantity": 29.0,
+      "final": true
+    },
+    {
+      "id": "GRN-012",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 12,
+        "page": null
+      },
+      "po_id": "PO-012",
+      "quantity": 27.0,
+      "final": true
+    },
+    {
+      "id": "GRN-013",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 13,
+        "page": null
+      },
+      "po_id": "PO-013",
+      "quantity": 30.0,
+      "final": true
+    },
+    {
+      "id": "GRN-014",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 14,
+        "page": null
+      },
+      "po_id": "PO-014",
+      "quantity": 27.0,
+      "final": true
+    },
+    {
+      "id": "GRN-015",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 15,
+        "page": null
+      },
+      "po_id": "PO-015",
+      "quantity": 17.0,
+      "final": true
+    },
+    {
+      "id": "GRN-016",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 16,
+        "page": null
+      },
+      "po_id": "PO-016",
+      "quantity": 28.0,
+      "final": true
+    },
+    {
+      "id": "GRN-017",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 17,
+        "page": null
+      },
+      "po_id": "PO-017",
+      "quantity": 10.0,
+      "final": true
+    },
+    {
+      "id": "GRN-018",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 18,
+        "page": null
+      },
+      "po_id": "PO-018",
+      "quantity": 15.0,
+      "final": true
+    },
+    {
+      "id": "GRN-019",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 19,
+        "page": null
+      },
+      "po_id": "PO-019",
+      "quantity": 23.0,
+      "final": true
+    },
+    {
+      "id": "GRN-020",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 20,
+        "page": null
+      },
+      "po_id": "PO-020",
+      "quantity": 18.0,
+      "final": true
+    },
+    {
+      "id": "GRN-021",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 21,
+        "page": null
+      },
+      "po_id": "PO-021",
+      "quantity": 16.0,
+      "final": true
+    },
+    {
+      "id": "GRN-022",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 22,
+        "page": null
+      },
+      "po_id": "PO-022",
+      "quantity": 20.0,
+      "final": true
+    },
+    {
+      "id": "GRN-023",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 23,
+        "page": null
+      },
+      "po_id": "PO-023",
+      "quantity": 12.0,
+      "final": true
+    },
+    {
+      "id": "GRN-024",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 24,
+        "page": null
+      },
+      "po_id": "PO-024",
+      "quantity": 13.0,
+      "final": true
+    },
+    {
+      "id": "GRN-025",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 25,
+        "page": null
+      },
+      "po_id": "PO-025",
+      "quantity": 21.0,
+      "final": true
+    },
+    {
+      "id": "GRN-026",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 26,
+        "page": null
+      },
+      "po_id": "PO-026",
+      "quantity": 18.0,
+      "final": true
+    },
+    {
+      "id": "GRN-027",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 27,
+        "page": null
+      },
+      "po_id": "PO-027",
+      "quantity": 24.0,
+      "final": true
+    },
+    {
+      "id": "GRN-028",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 28,
+        "page": null
+      },
+      "po_id": "PO-028",
+      "quantity": 13.0,
+      "final": true
+    },
+    {
+      "id": "GRN-029",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 29,
+        "page": null
+      },
+      "po_id": "PO-029",
+      "quantity": 12.0,
+      "final": true
+    },
+    {
+      "id": "GRN-030",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 30,
+        "page": null
+      },
+      "po_id": "PO-030",
+      "quantity": 19.0,
+      "final": true
+    },
+    {
+      "id": "GRN-031",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 31,
+        "page": null
+      },
+      "po_id": "PO-031",
+      "quantity": 29.0,
+      "final": true
+    },
+    {
+      "id": "GRN-032",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 32,
+        "page": null
+      },
+      "po_id": "PO-032",
+      "quantity": 28.0,
+      "final": true
+    },
+    {
+      "id": "GRN-033",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 33,
+        "page": null
+      },
+      "po_id": "PO-033",
+      "quantity": 12.0,
+      "final": true
+    },
+    {
+      "id": "GRN-034",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 34,
+        "page": null
+      },
+      "po_id": "PO-034",
+      "quantity": 17.0,
+      "final": true
+    },
+    {
+      "id": "GRN-035",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 35,
+        "page": null
+      },
+      "po_id": "PO-035",
+      "quantity": 19.0,
+      "final": true
+    },
+    {
+      "id": "GRN-036",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 36,
+        "page": null
+      },
+      "po_id": "PO-036",
+      "quantity": 17.0,
+      "final": true
+    },
+    {
+      "id": "GRN-037",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 37,
+        "page": null
+      },
+      "po_id": "PO-037",
+      "quantity": 22.0,
+      "final": true
+    },
+    {
+      "id": "GRN-038",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 38,
+        "page": null
+      },
+      "po_id": "PO-038",
+      "quantity": 24.0,
+      "final": true
+    },
+    {
+      "id": "GRN-039",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 39,
+        "page": null
+      },
+      "po_id": "PO-039",
+      "quantity": 21.0,
+      "final": true
+    },
+    {
+      "id": "GRN-040",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 40,
+        "page": null
+      },
+      "po_id": "PO-040",
+      "quantity": 21.0,
+      "final": true
+    },
+    {
+      "id": "GRN-041",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 41,
+        "page": null
+      },
+      "po_id": "PO-041",
+      "quantity": 16.0,
+      "final": true
+    },
+    {
+      "id": "GRN-042",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 42,
+        "page": null
+      },
+      "po_id": "PO-042",
+      "quantity": 18.0,
+      "final": true
+    },
+    {
+      "id": "GRN-043",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 43,
+        "page": null
+      },
+      "po_id": "PO-043",
+      "quantity": 30.0,
+      "final": true
+    },
+    {
+      "id": "GRN-044",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 44,
+        "page": null
+      },
+      "po_id": "PO-044",
+      "quantity": 29.0,
+      "final": true
+    },
+    {
+      "id": "GRN-045",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 45,
+        "page": null
+      },
+      "po_id": "PO-045",
+      "quantity": 15.0,
+      "final": true
+    },
+    {
+      "id": "GRN-046",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 46,
+        "page": null
+      },
+      "po_id": "PO-046",
+      "quantity": 17.0,
+      "final": true
+    },
+    {
+      "id": "GRN-047",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 47,
+        "page": null
+      },
+      "po_id": "PO-047",
+      "quantity": 24.0,
+      "final": true
+    },
+    {
+      "id": "GRN-048",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 48,
+        "page": null
+      },
+      "po_id": "PO-048",
+      "quantity": 18.0,
+      "final": true
+    },
+    {
+      "id": "GRN-049",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 49,
+        "page": null
+      },
+      "po_id": "PO-049",
+      "quantity": 27.0,
+      "final": true
+    },
+    {
+      "id": "GRN-050",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 50,
+        "page": null
+      },
+      "po_id": "PO-050",
+      "quantity": 20.0,
+      "final": true
+    },
+    {
+      "id": "GRN-051",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 51,
+        "page": null
+      },
+      "po_id": "PO-051",
+      "quantity": 11.0,
+      "final": true
+    },
+    {
+      "id": "GRN-052",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 52,
+        "page": null
+      },
+      "po_id": "PO-052",
+      "quantity": 11.0,
+      "final": true
+    },
+    {
+      "id": "GRN-053",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 53,
+        "page": null
+      },
+      "po_id": "PO-053",
+      "quantity": 22.0,
+      "final": true
+    },
+    {
+      "id": "GRN-054",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 54,
+        "page": null
+      },
+      "po_id": "PO-054",
+      "quantity": 12.0,
+      "final": true
+    },
+    {
+      "id": "GRN-055",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 55,
+        "page": null
+      },
+      "po_id": "PO-055",
+      "quantity": 28.0,
+      "final": true
+    },
+    {
+      "id": "GRN-056",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 56,
+        "page": null
+      },
+      "po_id": "PO-056",
+      "quantity": 20.0,
+      "final": true
+    },
+    {
+      "id": "GRN-057",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 57,
+        "page": null
+      },
+      "po_id": "PO-057",
+      "quantity": 30.0,
+      "final": true
+    },
+    {
+      "id": "GRN-058",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 58,
+        "page": null
+      },
+      "po_id": "PO-058",
+      "quantity": 22.0,
+      "final": true
+    },
+    {
+      "id": "GRN-059",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 59,
+        "page": null
+      },
+      "po_id": "PO-059",
+      "quantity": 24.0,
+      "final": true
+    },
+    {
+      "id": "GRN-060",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 60,
+        "page": null
+      },
+      "po_id": "PO-060",
+      "quantity": 18.0,
+      "final": true
+    },
+    {
+      "id": "GRN-061",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 61,
+        "page": null
+      },
+      "po_id": "PO-061",
+      "quantity": 30.0,
+      "final": true
+    },
+    {
+      "id": "GRN-062",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 62,
+        "page": null
+      },
+      "po_id": "PO-062",
+      "quantity": 50.0,
+      "final": true
+    },
+    {
+      "id": "GRN-063",
+      "source": {
+        "document": "synthetic/deliveries.json",
+        "row": 63,
+        "page": null
+      },
+      "po_id": "PO-063",
+      "quantity": 50.0,
+      "final": true
+    }
+  ],
+  "bids": [
+    {
+      "id": "BID-001",
+      "source": {
+        "document": "synthetic/bids.json",
+        "row": 1,
+        "page": null
+      },
+      "tender": "T-001",
+      "vendor_id": "V001",
+      "amount": 100000.0,
+      "winner": true,
+      "date": "2026-10-01"
+    },
+    {
+      "id": "BID-002",
+      "source": {
+        "document": "synthetic/bids.json",
+        "row": 2,
+        "page": null
+      },
+      "tender": "T-001",
+      "vendor_id": "V002",
+      "amount": 116000.0,
+      "winner": false,
+      "date": "2026-10-01"
+    },
+    {
+      "id": "BID-003",
+      "source": {
+        "document": "synthetic/bids.json",
+        "row": 3,
+        "page": null
+      },
+      "tender": "T-001",
+      "vendor_id": "V003",
+      "amount": 117000.0,
+      "winner": false,
+      "date": "2026-10-01"
+    },
+    {
+      "id": "BID-004",
+      "source": {
+        "document": "synthetic/bids.json",
+        "row": 4,
+        "page": null
+      },
+      "tender": "T-002",
+      "vendor_id": "V001",
+      "amount": 116000.0,
+      "winner": false,
+      "date": "2026-10-02"
+    },
+    {
+      "id": "BID-005",
+      "source": {
+        "document": "synthetic/bids.json",
+        "row": 5,
+        "page": null
+      },
+      "tender": "T-002",
+      "vendor_id": "V002",
+      "amount": 101000.0,
+      "winner": true,
+      "date": "2026-10-02"
+    },
+    {
+      "id": "BID-006",
+      "source": {
+        "document": "synthetic/bids.json",
+        "row": 6,
+        "page": null
+      },
+      "tender": "T-002",
+      "vendor_id": "V003",
+      "amount": 118000.0,
+      "winner": false,
+      "date": "2026-10-02"
+    },
+    {
+      "id": "BID-007",
+      "source": {
+        "document": "synthetic/bids.json",
+        "row": 7,
+        "page": null
+      },
+      "tender": "T-003",
+      "vendor_id": "V001",
+      "amount": 117000.0,
+      "winner": false,
+      "date": "2026-10-03"
+    },
+    {
+      "id": "BID-008",
+      "source": {
+        "document": "synthetic/bids.json",
+        "row": 8,
+        "page": null
+      },
+      "tender": "T-003",
+      "vendor_id": "V002",
+      "amount": 118000.0,
+      "winner": false,
+      "date": "2026-10-03"
+    },
+    {
+      "id": "BID-009",
+      "source": {
+        "document": "synthetic/bids.json",
+        "row": 9,
+        "page": null
+      },
+      "tender": "T-003",
+      "vendor_id": "V003",
+      "amount": 102000.0,
+      "winner": true,
+      "date": "2026-10-03"
+    },
+    {
+      "id": "BID-010",
+      "source": {
+        "document": "synthetic/bids.json",
+        "row": 10,
+        "page": null
+      },
+      "tender": "T-004",
+      "vendor_id": "V001",
+      "amount": 103000.0,
+      "winner": true,
+      "date": "2026-10-04"
+    },
+    {
+      "id": "BID-011",
+      "source": {
+        "document": "synthetic/bids.json",
+        "row": 11,
+        "page": null
+      },
+      "tender": "T-004",
+      "vendor_id": "V002",
+      "amount": 119000.0,
+      "winner": false,
+      "date": "2026-10-04"
+    },
+    {
+      "id": "BID-012",
+      "source": {
+        "document": "synthetic/bids.json",
+        "row": 12,
+        "page": null
+      },
+      "tender": "T-004",
+      "vendor_id": "V003",
+      "amount": 120000.0,
+      "winner": false,
+      "date": "2026-10-04"
+    },
+    {
+      "id": "BID-013",
+      "source": {
+        "document": "synthetic/bids.json",
+        "row": 13,
+        "page": null
+      },
+      "tender": "T-005",
+      "vendor_id": "V001",
+      "amount": 119000.0,
+      "winner": false,
+      "date": "2026-10-05"
+    },
+    {
+      "id": "BID-014",
+      "source": {
+        "document": "synthetic/bids.json",
+        "row": 14,
+        "page": null
+      },
+      "tender": "T-005",
+      "vendor_id": "V002",
+      "amount": 104000.0,
+      "winner": true,
+      "date": "2026-10-05"
+    },
+    {
+      "id": "BID-015",
+      "source": {
+        "document": "synthetic/bids.json",
+        "row": 15,
+        "page": null
+      },
+      "tender": "T-005",
+      "vendor_id": "V003",
+      "amount": 121000.0,
+      "winner": false,
+      "date": "2026-10-05"
+    },
+    {
+      "id": "BID-016",
+      "source": {
+        "document": "synthetic/bids.json",
+        "row": 16,
+        "page": null
+      },
+      "tender": "T-006",
+      "vendor_id": "V001",
+      "amount": 120000.0,
+      "winner": false,
+      "date": "2026-10-06"
+    },
+    {
+      "id": "BID-017",
+      "source": {
+        "document": "synthetic/bids.json",
+        "row": 17,
+        "page": null
+      },
+      "tender": "T-006",
+      "vendor_id": "V002",
+      "amount": 121000.0,
+      "winner": false,
+      "date": "2026-10-06"
+    },
+    {
+      "id": "BID-018",
+      "source": {
+        "document": "synthetic/bids.json",
+        "row": 18,
+        "page": null
+      },
+      "tender": "T-006",
+      "vendor_id": "V003",
+      "amount": 105000.0,
+      "winner": true,
+      "date": "2026-10-06"
+    }
+  ],
+  "policy": {
+    "approval_threshold": 50000.0,
+    "near_threshold_ratio": 0.9,
+    "window_days": 7,
+    "price_ratio": 1.5,
+    "minimum_price_peers": 5
+  }
+}

@@ -1,0 +1,396 @@
+{
+  "$defs": {
+    "Bid": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 100,
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "source": {
+          "$ref": "#/$defs/Source"
+        },
+        "tender": {
+          "title": "Tender",
+          "type": "string"
+        },
+        "vendor_id": {
+          "title": "Vendor Id",
+          "type": "string"
+        },
+        "amount": {
+          "minimum": 0,
+          "title": "Amount",
+          "type": "number"
+        },
+        "winner": {
+          "title": "Winner",
+          "type": "boolean"
+        },
+        "date": {
+          "format": "date",
+          "title": "Date",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "source",
+        "tender",
+        "vendor_id",
+        "amount",
+        "winner",
+        "date"
+      ],
+      "title": "Bid",
+      "type": "object"
+    },
+    "Delivery": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 100,
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "source": {
+          "$ref": "#/$defs/Source"
+        },
+        "po_id": {
+          "title": "Po Id",
+          "type": "string"
+        },
+        "quantity": {
+          "minimum": 0,
+          "title": "Quantity",
+          "type": "number"
+        },
+        "final": {
+          "title": "Final",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "source",
+        "po_id",
+        "quantity",
+        "final"
+      ],
+      "title": "Delivery",
+      "type": "object"
+    },
+    "Invoice": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 100,
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "source": {
+          "$ref": "#/$defs/Source"
+        },
+        "number": {
+          "title": "Number",
+          "type": "string"
+        },
+        "po_id": {
+          "title": "Po Id",
+          "type": "string"
+        },
+        "vendor_id": {
+          "title": "Vendor Id",
+          "type": "string"
+        },
+        "quantity": {
+          "exclusiveMinimum": 0,
+          "title": "Quantity",
+          "type": "number"
+        },
+        "amount": {
+          "minimum": 0,
+          "title": "Amount",
+          "type": "number"
+        }
+      },
+      "required": [
+        "id",
+        "source",
+        "number",
+        "po_id",
+        "vendor_id",
+        "quantity",
+        "amount"
+      ],
+      "title": "Invoice",
+      "type": "object"
+    },
+    "PO": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 100,
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "source": {
+          "$ref": "#/$defs/Source"
+        },
+        "vendor_id": {
+          "title": "Vendor Id",
+          "type": "string"
+        },
+        "project": {
+          "title": "Project",
+          "type": "string"
+        },
+        "category": {
+          "title": "Category",
+          "type": "string"
+        },
+        "date": {
+          "format": "date",
+          "title": "Date",
+          "type": "string"
+        },
+        "quantity": {
+          "exclusiveMinimum": 0,
+          "title": "Quantity",
+          "type": "number"
+        },
+        "unit_price": {
+          "minimum": 0,
+          "title": "Unit Price",
+          "type": "number"
+        },
+        "amount": {
+          "minimum": 0,
+          "title": "Amount",
+          "type": "number"
+        },
+        "unit": {
+          "default": "each",
+          "title": "Unit",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "source",
+        "vendor_id",
+        "project",
+        "category",
+        "date",
+        "quantity",
+        "unit_price",
+        "amount"
+      ],
+      "title": "PO",
+      "type": "object"
+    },
+    "Policy": {
+      "additionalProperties": false,
+      "properties": {
+        "approval_threshold": {
+          "default": 50000,
+          "exclusiveMinimum": 0,
+          "title": "Approval Threshold",
+          "type": "number"
+        },
+        "near_threshold_ratio": {
+          "default": 0.9,
+          "exclusiveMaximum": 1,
+          "exclusiveMinimum": 0,
+          "title": "Near Threshold Ratio",
+          "type": "number"
+        },
+        "window_days": {
+          "default": 7,
+          "maximum": 90,
+          "minimum": 1,
+          "title": "Window Days",
+          "type": "integer"
+        },
+        "price_ratio": {
+          "default": 1.5,
+          "exclusiveMinimum": 1,
+          "title": "Price Ratio",
+          "type": "number"
+        },
+        "minimum_price_peers": {
+          "default": 5,
+          "minimum": 3,
+          "title": "Minimum Price Peers",
+          "type": "integer"
+        }
+      },
+      "title": "Policy",
+      "type": "object"
+    },
+    "Source": {
+      "additionalProperties": false,
+      "properties": {
+        "document": {
+          "maxLength": 300,
+          "minLength": 1,
+          "title": "Document",
+          "type": "string"
+        },
+        "row": {
+          "minimum": 1,
+          "title": "Row",
+          "type": "integer"
+        },
+        "page": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Page"
+        }
+      },
+      "required": [
+        "document",
+        "row"
+      ],
+      "title": "Source",
+      "type": "object"
+    },
+    "Vendor": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 100,
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "source": {
+          "$ref": "#/$defs/Source"
+        },
+        "name": {
+          "maxLength": 200,
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "bank": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Bank"
+        },
+        "address": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Address"
+        }
+      },
+      "required": [
+        "id",
+        "source",
+        "name"
+      ],
+      "title": "Vendor",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "provenance": {
+      "default": "synthetic",
+      "enum": [
+        "synthetic",
+        "user-supplied"
+      ],
+      "title": "Provenance",
+      "type": "string"
+    },
+    "currency": {
+      "default": "INR",
+      "pattern": "^[A-Z]{3}$",
+      "title": "Currency",
+      "type": "string"
+    },
+    "vendors": {
+      "items": {
+        "$ref": "#/$defs/Vendor"
+      },
+      "maxItems": 500,
+      "title": "Vendors",
+      "type": "array"
+    },
+    "purchase_orders": {
+      "items": {
+        "$ref": "#/$defs/PO"
+      },
+      "maxItems": 2000,
+      "title": "Purchase Orders",
+      "type": "array"
+    },
+    "invoices": {
+      "items": {
+        "$ref": "#/$defs/Invoice"
+      },
+      "maxItems": 4000,
+      "title": "Invoices",
+      "type": "array"
+    },
+    "deliveries": {
+      "items": {
+        "$ref": "#/$defs/Delivery"
+      },
+      "maxItems": 4000,
+      "title": "Deliveries",
+      "type": "array"
+    },
+    "bids": {
+      "items": {
+        "$ref": "#/$defs/Bid"
+      },
+      "maxItems": 2000,
+      "title": "Bids",
+      "type": "array"
+    },
+    "policy": {
+      "$ref": "#/$defs/Policy"
+    }
+  },
+  "required": [
+    "vendors",
+    "purchase_orders"
+  ],
+  "title": "Dataset",
+  "type": "object"
+}

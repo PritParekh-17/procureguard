@@ -1,0 +1,1 @@
+The app serves on port 3000 through the Cloud environment owner-only route. This is not public deployment for judges. Desktop browser verification passed for the overview, guided demo, source evidence, network, assistant, bid comparison and error states. Mobile rendering remains unverified.

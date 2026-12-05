@@ -1,0 +1,205 @@
+{
+  "$defs": {
+    "Quote": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 100,
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "source": {
+          "$ref": "#/$defs/Source"
+        },
+        "vendor_id": {
+          "title": "Vendor Id",
+          "type": "string"
+        },
+        "currency": {
+          "pattern": "^[A-Z]{3}$",
+          "title": "Currency",
+          "type": "string"
+        },
+        "lines": {
+          "items": {
+            "$ref": "#/$defs/QuoteLine"
+          },
+          "title": "Lines",
+          "type": "array"
+        },
+        "exclusions": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Exclusions",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "source",
+        "vendor_id",
+        "currency",
+        "lines"
+      ],
+      "title": "Quote",
+      "type": "object"
+    },
+    "QuoteLine": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 100,
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "source": {
+          "$ref": "#/$defs/Source"
+        },
+        "code": {
+          "title": "Code",
+          "type": "string"
+        },
+        "quantity": {
+          "minimum": 0,
+          "title": "Quantity",
+          "type": "number"
+        },
+        "unit": {
+          "default": "each",
+          "title": "Unit",
+          "type": "string"
+        },
+        "amount": {
+          "minimum": 0,
+          "title": "Amount",
+          "type": "number"
+        },
+        "included": {
+          "default": true,
+          "title": "Included",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "source",
+        "code",
+        "quantity",
+        "amount"
+      ],
+      "title": "QuoteLine",
+      "type": "object"
+    },
+    "Scope": {
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "title": "Code",
+          "type": "string"
+        },
+        "quantity": {
+          "exclusiveMinimum": 0,
+          "title": "Quantity",
+          "type": "number"
+        },
+        "unit": {
+          "default": "each",
+          "title": "Unit",
+          "type": "string"
+        }
+      },
+      "required": [
+        "code",
+        "quantity"
+      ],
+      "title": "Scope",
+      "type": "object"
+    },
+    "Source": {
+      "additionalProperties": false,
+      "properties": {
+        "document": {
+          "maxLength": 300,
+          "minLength": 1,
+          "title": "Document",
+          "type": "string"
+        },
+        "row": {
+          "minimum": 1,
+          "title": "Row",
+          "type": "integer"
+        },
+        "page": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Page"
+        }
+      },
+      "required": [
+        "document",
+        "row"
+      ],
+      "title": "Source",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "currency": {
+      "default": "INR",
+      "pattern": "^[A-Z]{3}$",
+      "title": "Currency",
+      "type": "string"
+    },
+    "provenance": {
+      "default": "synthetic",
+      "enum": [
+        "synthetic",
+        "user-supplied"
+      ],
+      "title": "Provenance",
+      "type": "string"
+    },
+    "scope": {
+      "items": {
+        "$ref": "#/$defs/Scope"
+      },
+      "maxItems": 200,
+      "minItems": 1,
+      "title": "Scope",
+      "type": "array"
+    },
+    "quotes": {
+      "items": {
+        "$ref": "#/$defs/Quote"
+      },
+      "maxItems": 50,
+      "minItems": 1,
+      "title": "Quotes",
+      "type": "array"
+    }
+  },
+  "required": [
+    "scope",
+    "quotes"
+  ],
+  "title": "LevelRequest",
+  "type": "object"
+}

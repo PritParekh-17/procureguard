@@ -1,0 +1,26 @@
+[
+  {
+    "id": "Q-1",
+    "vendor_id": "SYNTHETIC-SUPPLIER-1",
+    "currency": "INR",
+    "source": {
+      "document": "synthetic/quote-1.json",
+      "row": 1
+    },
+    "exclusions": [
+      "Commissioning excluded"
+    ]
+  },
+  {
+    "id": "QL-1-1",
+    "source": {
+      "document": "synthetic/quote-1.json",
+      "row": 2
+    },
+    "code": "SWITCHGEAR",
+    "quantity": 1,
+    "unit": "package",
+    "amount": 850000,
+    "included": true
+  }
+]

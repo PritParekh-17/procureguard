@@ -1,0 +1,36 @@
+[
+  {
+    "id": "Q-3",
+    "vendor_id": "SYNTHETIC-SUPPLIER-3",
+    "currency": "INR",
+    "source": {
+      "document": "synthetic/quote-3.json",
+      "row": 1
+    },
+    "exclusions": []
+  },
+  {
+    "id": "QL-3-1",
+    "source": {
+      "document": "synthetic/quote-3.json",
+      "row": 2
+    },
+    "code": "SWITCHGEAR",
+    "quantity": 1,
+    "unit": "package",
+    "amount": 980000,
+    "included": true
+  },
+  {
+    "id": "QL-3-2",
+    "source": {
+      "document": "synthetic/quote-3.json",
+      "row": 3
+    },
+    "code": "COMMISSIONING",
+    "quantity": 1,
+    "unit": "service",
+    "amount": 50000,
+    "included": true
+  }
+]

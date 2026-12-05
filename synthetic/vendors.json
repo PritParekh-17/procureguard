@@ -1,0 +1,50 @@
+[
+  {
+    "id": "V001",
+    "name": "Aster Electrical",
+    "bank": "BANK-77",
+    "address": "14 Industrial Estate"
+  },
+  {
+    "id": "V002",
+    "name": "Meridian Supplies",
+    "bank": "BANK-77",
+    "address": "14 Industrial Estate"
+  },
+  {
+    "id": "V003",
+    "name": "Cobalt Industrial",
+    "bank": "BANK-03",
+    "address": "27 Business Park"
+  },
+  {
+    "id": "V004",
+    "name": "Northstar Components",
+    "bank": "BANK-04",
+    "address": "36 Business Park"
+  },
+  {
+    "id": "V005",
+    "name": "Vertex Engineering",
+    "bank": "BANK-05",
+    "address": "45 Business Park"
+  },
+  {
+    "id": "V006",
+    "name": "Summit Logistics",
+    "bank": "BANK-06",
+    "address": "54 Business Park"
+  },
+  {
+    "id": "V007",
+    "name": "Orion Materials",
+    "bank": "BANK-07",
+    "address": "63 Business Park"
+  },
+  {
+    "id": "V008",
+    "name": "Pioneer Systems",
+    "bank": "BANK-08",
+    "address": "72 Business Park"
+  }
+]

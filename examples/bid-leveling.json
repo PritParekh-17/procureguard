@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "currency": "INR",
+  "provenance": "synthetic",
+  "scope": [
+    {
+      "code": "SWITCHGEAR",
+      "quantity": 1,
+      "unit": "package"
+    },
+    {
+      "code": "COMMISSIONING",
+      "quantity": 1,
+      "unit": "service"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q-1",
+      "vendor_id": "SYNTHETIC-SUPPLIER-1",
+      "currency": "INR",
+      "source": {
+        "document": "synthetic/quote-1.json",
+        "row": 1
+      },
+      "lines": [
+        {
+          "id": "QL-1-1",
+          "source": {
+            "document": "synthetic/quote-1.json",
+            "row": 2
+          },
+          "code": "SWITCHGEAR",
+          "quantity": 1,
+          "unit": "package",
+          "amount": 850000,
+          "included": true
+        }
+      ],
+      "exclusions": [
+        "Commissioning excluded"
+      ]
+    },
+    {
+      "id": "Q-2",
+      "vendor_id": "SYNTHETIC-SUPPLIER-2",
+      "currency": "INR",
+      "source": {
+        "document": "synthetic/quote-2.json",
+        "row": 1
+      },
+      "lines": [
+        {
+          "id": "QL-2-1",
+          "source": {
+            "document": "synthetic/quote-2.json",
+            "row": 2
+          },
+          "code": "SWITCHGEAR",
+          "quantity": 1,
+          "unit": "package",
+          "amount": 920000,
+          "included": true
+        },
+        {
+          "id": "QL-2-2",
+          "source": {
+            "document": "synthetic/quote-2.json",
+            "row": 3
+          },
+          "code": "COMMISSIONING",
+          "quantity": 1,
+          "unit": "service",
+          "amount": 50000,
+          "included": true
+        }
+      ],
+      "exclusions": []
+    },
+    {
+      "id": "Q-3",
+      "vendor_id": "SYNTHETIC-SUPPLIER-3",
+      "currency": "INR",
+      "source": {
+        "document": "synthetic/quote-3.json",
+        "row": 1
+      },
+      "lines": [
+        {
+          "id": "QL-3-1",
+          "source": {
+            "document": "synthetic/quote-3.json",
+            "row": 2
+          },
+          "code": "SWITCHGEAR",
+          "quantity": 1,
+          "unit": "package",
+          "amount": 980000,
+          "included": true
+        },
+        {
+          "id": "QL-3-2",
+          "source": {
+            "document": "synthetic/quote-3.json",
+            "row": 3
+          },
+          "code": "COMMISSIONING",
+          "quantity": 1,
+          "unit": "service",
+          "amount": 50000,
+          "included": true
+        }
+      ],
+      "exclusions": []
+    }
+  ]
+}
